@@ -1,0 +1,384 @@
+<resources>
+    <string name="app_name">NearChat</string>
+    <string name="tagline_serverless">مراسلة P2P بدون إنترنت</string>
+
+    <!-- Navigation -->
+    <string name="nav_chats">الدردشات</string>
+    <string name="nav_radar">بالقرب</string>
+    <string name="nav_internet">الإنترنت</string>
+    <string name="nav_profile">الملف الشخصي</string>
+
+    <!-- Startup Language Selection -->
+    <string name="lang_picker_badge">7 لغات متاحة</string>
+    <string name="lang_picker_title">اختر لغتك</string>
+    <string name="lang_picker_subtitle">اختر اللغة التي تريد استخدامها في NearChat. يمكنك التبديل في أي وقت من الملف الشخصي.</string>
+    <string name="lang_picker_continue">متابعة</string>
+    <string name="lang_dialog_title">اختر اللغة</string>
+    <string name="lang_current_label">لغة التطبيق</string>
+    <string name="lang_change_hint">اضغط للتبديل بين 7 لغات مدعومة</string>
+
+    <!-- Onboarding -->
+    <string name="onboarding_badge">P2P بدون خادم و E2EE عالمي</string>
+    <string name="onboarding_title">مرحباً بك في NearChat</string>
+    <string name="onboarding_subtitle">تحدث مع القريبين عبر Bluetooth و Wi-Fi Direct بدون خادم، أو راسل أي شخص في العالم عبر الإنترنت المشفر.</string>
+    <string name="onboarding_choose_photo">اختر صورة</string>
+    <string name="onboarding_use_emoji">استخدم رمزاً</string>
+    <string name="onboarding_nickname_label">اسمك المستعار</string>
+    <string name="onboarding_nickname_hint">الاسم الذي يراه الآخرون</string>
+    <string name="onboarding_avatar_badge">رمز الصورة الرمزية</string>
+    <string name="onboarding_accent_color">لون التمييز</string>
+    <string name="onboarding_continue">المتابعة إلى NearChat</string>
+    <string name="onboarding_default_name">صديق NearChat</string>
+
+    <!-- Chats List & Joined Search -->
+    <string name="chats_subtitle">P2P القريب وإنترنت E2EE</string>
+    <string name="chats_connected_count">%1$d متصل</string>
+    <string name="chats_radar_active">الرادار نشط</string>
+    <string name="chats_offline_radar">غير متصل · اضغط بالقرب</string>
+    <string name="chats_search_placeholder">ابحث في الأشخاص أو الغرف المنضمة أو #ID</string>
+    <string name="filter_all">الكل</string>
+    <string name="filter_people">الأشخاص</string>
+    <string name="filter_rooms">الغرف</string>
+    <string name="filter_nearby">بالقرب</string>
+    <string name="filter_internet">الإنترنت</string>
+    <string name="chats_empty_title">لا توجد محادثات بعد</string>
+    <string name="chats_empty_subtitle">اضغط + بالأسفل لإضافة شخص في أي مكان برقم المستخدم المكون من 6 أرقام، أو افتح بالقرب للاتصال دون إنترنت.</string>
+    <string name="chats_empty_filtered_title">لا توجد محادثات محفوظة مطابقة</string>
+    <string name="chats_empty_filtered_subtitle">يقوم هذا البحث بتصفية الأشخاص والغرف التي انضممت إليها بالفعل. اضغط + بالأسفل لإضافة شخص جديد.</string>
+    <string name="chats_empty_add_person">إضافة شخص</string>
+    <string name="chats_empty_find_nearby">البحث بالقرب</string>
+    <string name="chats_tap_to_start">اضغط لبدء المحادثة</string>
+    <string name="chats_badge_net">نت</string>
+    <string name="chats_badge_p2p">P2P</string>
+    <string name="fab_quick_actions_cd">إجراءات سريعة وإضافة شخص</string>
+
+    <!-- Bottom '+' Quick Actions & Add Person -->
+    <string name="sheet_quick_actions_title">بدء المراسلة</string>
+    <string name="sheet_quick_actions_subtitle">أضف أشخاصاً من حول العالم أو أنشئ غرفة مشفرة</string>
+    <string name="action_add_person">إضافة شخص</string>
+    <string name="action_add_person_desc">البحث برقم المستخدم المكون من 6 أرقام أو البريد أو الاسم</string>
+    <string name="action_find_nearby">البحث عن الأجهزة القريبة</string>
+    <string name="action_find_nearby_desc">فحص أجهزة Bluetooth و Wi-Fi Direct دون إنترنت</string>
+    <string name="action_new_local_room">غرفة محلية جديدة</string>
+    <string name="action_new_local_room_desc">دردشة جماعية دون إنترنت للأجهزة القريبة</string>
+    <string name="action_new_internet_room">غرفة إنترنت E2EE جديدة</string>
+    <string name="action_new_internet_room_desc">غرفة عالمية مشفرة برمز دعوة</string>
+    <string name="action_join_room_code">الانضمام برمز</string>
+    <string name="action_join_room_code_desc">أدخل رمزاً للانضمام إلى غرفة E2EE عالمية</string>
+
+    <string name="add_person_title">إضافة شخص</string>
+    <string name="add_person_subtitle">ابحث عالمياً برقم المستخدم المكون من 6 أرقام أو البريد أو الاسم.</string>
+    <string name="add_person_your_id">رقم المستخدم الخاص بك</string>
+    <string name="action_copy">نسخ</string>
+    <string name="copied_user_number">تم نسخ رقم المستخدم</string>
+    <string name="add_person_input_label">رقم المستخدم أو البريد أو الاسم</string>
+    <string name="add_person_input_placeholder">مثال: 482910 أو الاسم</string>
+    <string name="add_person_find_btn">بحث</string>
+    <string name="add_person_results_header">الأشخاص الذين تم العثور عليهم</string>
+    <string name="add_person_no_results">لم يتم العثور على مستخدم مطابق. تحقق من رقم المستخدم أو الاسم.</string>
+    <string name="add_person_signin_required">سجّل الدخول بحساب Google للبحث وإضافة أشخاص حول العالم عبر مرحّل الإنترنت المشفر.</string>
+    <string name="add_person_chat_btn">دردشة</string>
+
+    <!-- Nearby Radar -->
+    <string name="radar_title">الرادار القريب</string>
+    <string name="radar_subtitle">شبكة Bluetooth و Wi-Fi Direct</string>
+    <string name="radar_host_room">إنشاء غرفة</string>
+    <string name="radar_visible_as">مرئي باسم \"%1$s\"</string>
+    <string name="radar_paused">تم إيقاف الاكتشاف</string>
+    <string name="radar_stats">%1$d متصل · %2$d قريب</string>
+    <string name="radar_enable_nearby">تفعيل القريب</string>
+    <string name="radar_pause">إيقاف الرادار</string>
+    <string name="radar_go_discoverable">كن مرئياً</string>
+    <string name="radar_perm_title">مطلوب إذن الأجهزة القريبة</string>
+    <string name="radar_perm_desc">يستخدم NearChat Bluetooth و Wi-Fi Direct فقط لاكتشاف ومراسلة الأجهزة القريبة بدون خادم.</string>
+    <string name="radar_perm_cta">منح إذن القريب</string>
+    <string name="radar_bt_wifi_off">Bluetooth و Wi-Fi متوقفان</string>
+    <string name="radar_bt_off">Bluetooth متوقف</string>
+    <string name="radar_wifi_off">Wi-Fi متوقف</string>
+    <string name="radar_radios_hint">قم بتشغيل Bluetooth و Wi-Fi لاكتشاف موثوق ونقل سريع بدون خادم.</string>
+    <string name="radar_bt_settings">إعدادات Bluetooth</string>
+    <string name="radar_wifi_settings">إعدادات Wi-Fi</string>
+    <string name="radar_connected_peers">الأقران المتصلون (%1$d)</string>
+    <string name="radar_local_rooms">الغرف المحلية (%1$d)</string>
+    <string name="radar_nearby_devices">الأجهزة القريبة (%1$d)</string>
+    <string name="radar_listening">جارٍ البحث عن أجهزة قريبة…</string>
+    <string name="radar_listening_hint">أبقِ NearChat مفتوحاً على جهاز آخر قريب للاكتشاف والاقتران مباشرة.</string>
+    <string name="radar_paused_hint">اضغط كن مرئياً أعلاه للإعلان عن جهازك والفحص.</string>
+    <string name="radar_connected_via_p2p">متصل مباشرة عبر P2P</string>
+    <string name="radar_tap_connect">اضغط اتصال للتحقق والدردشة</string>
+    <string name="radar_hosted_by">بواسطة %1$s · رمز %2$s</string>
+    <string name="action_chat">دردشة</string>
+    <string name="action_connect">اتصال</string>
+    <string name="action_join">انضمام</string>
+
+    <!-- Internet Relay -->
+    <string name="internet_title">مرحّل الإنترنت</string>
+    <string name="internet_subtitle">دردشة عالمية مشفرة من طرف إلى طرف</string>
+    <string name="internet_e2ee_active">التشفير نشط</string>
+    <string name="internet_search_joined_placeholder">ابحث في دردشات الإنترنت المنضمة أو #ID</string>
+    <string name="internet_gate_title">مرحّل إنترنت مشفر</string>
+    <string name="internet_gate_desc">راسل أي شخص في العالم عبر Wi-Fi أو بيانات الهاتف عند عدم توفر Bluetooth. يتم تشفير كل رسالة على جهازك.</string>
+    <string name="internet_gate_crypto">ECDH P-256 + AES-256-GCM محمي</string>
+    <string name="internet_gate_nearby_note">تبقى محادثات Bluetooth و Wi-Fi Direct القريبة بدون خادم ولا تتطلب تسجيل الدخول.</string>
+    <string name="internet_signin_cta">تسجيل الدخول عبر Google</string>
+    <string name="internet_signing_in">جارٍ تسجيل الدخول…</string>
+    <string name="internet_chats_header">دردشات الإنترنت المنضمة</string>
+    <string name="internet_empty_title">لا توجد دردشات إنترنت بعد</string>
+    <string name="internet_empty_desc">اضغط + لإضافة شخص حول العالم برقم المستخدم المكون من 6 أرقام أو انضم إلى غرفة برمز.</string>
+    <string name="internet_worldwide_tip">نعم، يمكنك الدردشة عالمياً هنا عبر الإنترنت بتشفير E2EE كامل.</string>
+
+    <!-- Chat Detail & Dialogs -->
+    <string name="chat_back_cd">العودة للدردشات</string>
+    <string name="chat_e2ee_internet">مرحّل إنترنت E2EE</string>
+    <string name="chat_e2ee_internet_room">غرفة إنترنت E2EE %1$s</string>
+    <string name="chat_signin_to_send">سجّل الدخول في تبويب الإنترنت للإرسال</string>
+    <string name="chat_room_peers">غرفة %1$s · %2$d أقران</string>
+    <string name="chat_room_no_peers">غرفة %1$s · لا يوجد أقران بالقرب</string>
+    <string name="chat_connected_p2p">متصل عبر E2EE P2P</string>
+    <string name="chat_offline_saved">غير متصل · السجل محفوظ</string>
+    <string name="chat_banner_internet_signin">سجّل الدخول عبر Google في تبويب الإنترنت لاستئناف المرحّل المشفر.</string>
+    <string name="chat_banner_room_empty">لا يوجد أقران متصلون في النطاق حالياً. تنتظر الرسائل إعادة الاتصال.</string>
+    <string name="chat_banner_peer_offline">%1$s خارج النطاق. اقترن من تبويب بالقرب لاستئناف الدردشة المباشرة.</string>
+    <string name="chat_placeholder_internet">رسالة مشفرة…</string>
+    <string name="chat_placeholder_nearby">رسالة قريبة…</string>
+    <string name="chat_send_cd">إرسال الرسالة</string>
+    <string name="chat_attach_photo_cd">إرسال صورة</string>
+    <string name="chat_attach_file_cd">إرسال ملف</string>
+    <string name="chat_menu_safety">التحقق من رقم الأمان</string>
+    <string name="chat_menu_timer">مؤقت الاختفاء</string>
+    <string name="chat_menu_delete">حذف المحادثة</string>
+    <string name="chat_delete_title">حذف المحادثة؟</string>
+    <string name="chat_delete_desc">يزيل هذا السجل المحلي المحفوظ لهذه المحادثة من جهازك.</string>
+    <string name="chat_receiving_photo">جارٍ استلام الصورة…</string>
+    <string name="chat_not_delivered">لم يتم التسليم</string>
+    <string name="action_delete">حذف</string>
+    <string name="action_cancel">إلغاء</string>
+    <string name="action_done">تم</string>
+    <string name="action_accept">قبول</string>
+    <string name="action_decline">رفض</string>
+    <string name="action_send">إرسال</string>
+    <string name="action_attach_photo">إرسال صورة</string>
+    <string name="action_attach_file">إرسال ملف</string>
+    <string name="action_ephemeral_timer">رسائل ذاتية الاختفاء</string>
+    <string name="action_create_room">غرفة جماعية جديدة</string>
+    <string name="action_start_radar">كن مرئياً</string>
+    <string name="action_stop_radar">إيقاف الرادار</string>
+    <string name="action_grant_permissions">تفعيل الوصول القريب</string>
+
+    <string name="ephemeral_title">الرسائل ذاتية الاختفاء</string>
+    <string name="ephemeral_subtitle">اختر المدة التي تبقى فيها الرسائل الجديدة قبل اختفائها.</string>
+    <string name="ephemeral_off_title">إيقاف (محفوظة محلياً)</string>
+    <string name="ephemeral_off_desc">تبقى الرسائل في سجل جهازك.</string>
+    <string name="ephemeral_10s_title">10 ثوانٍ</string>
+    <string name="ephemeral_10s_desc">تحذف تلقائياً بعد 10 ثوانٍ من الإرسال أو الاستلام.</string>
+    <string name="ephemeral_30s_title">30 ثانية</string>
+    <string name="ephemeral_30s_desc">تحذف تلقائياً بعد 30 ثانية من الإرسال أو الاستلام.</string>
+    <string name="ephemeral_5m_title">5 دقائق</string>
+    <string name="ephemeral_5m_desc">تحذف تلقائياً بعد 5 دقائق من الإرسال أو الاستلام.</string>
+    <string name="ephemeral_exit_title">عند قطع الاتصال</string>
+    <string name="ephemeral_exit_desc">تُمسح تلقائياً عند إغلاق الرابط.</string>
+
+    <string name="pairing_incoming_title">طلب اقتران وارد</string>
+    <string name="pairing_confirm_title">تأكيد الاقتران</string>
+    <string name="pairing_wants_connect">يريد %1$s الاتصال مباشرة عبر Nearby P2P.</string>
+    <string name="pairing_code_label">رمز التحقق</string>
+    <string name="pairing_verify_title">التحقق من الاتصال</string>
+    <string name="pairing_verify_hint">تأكد من تطابق هذا الرمز المكون من 4 أرقام على كلا الجهازين قبل الدردشة.</string>
+    <string name="e2ee_badge_label">مشفر من طرف إلى طرف</string>
+
+    <string name="room_create_local_title">غرفة محلية جديدة</string>
+    <string name="room_create_local_desc">يمكن لأي شخص متصل قريب اكتشاف هذه الغرفة والانضمام إليها بدون خادم.</string>
+    <string name="room_create_inet_title">غرفة إنترنت E2EE جديدة</string>
+    <string name="room_create_inet_desc">تنشئ غرفة سحابية مشفرة مع رمز قابل للمشاركة.</string>
+    <string name="room_name_label">اسم الغرفة</string>
+    <string name="room_name_placeholder">مثال: رحلة نهاية الأسبوع</string>
+    <string name="room_create_btn">إنشاء الغرفة</string>
+    <string name="room_join_title">الانضمام لغرفة إنترنت</string>
+    <string name="room_join_desc">أدخل رمز الغرفة الذي شاركه منشئ الغرفة.</string>
+    <string name="room_code_label">رمز الغرفة</string>
+    <string name="room_join_btn">انضمام</string>
+
+    <string name="safety_room_title">تشفير الغرفة</string>
+    <string name="safety_dm_title">التحقق من رقم الأمان</string>
+    <string name="safety_room_desc">الرسائل في %1$s (%2$s) مشفرة من طرف إلى طرف بمفتاح AES-256-GCM.</string>
+    <string name="safety_dm_desc">محادثتك %1$s مع %2$s مشفرة من طرف إلى طرف عبر ECDH P-256 و AES-256-GCM.</string>
+    <string name="safety_room_code_label">رمز دعوة الغرفة</string>
+    <string name="safety_fingerprint_label">بصمة الأمان</string>
+    <string name="safety_compare_hint">قارن هذا الرقم المكون من 60 خانة مع %1$s للتأكد من عدم وجود اعتراض.</string>
+    <string name="safety_pending_hint">في انتظار اكتمال تبادل المفتاح العام.</string>
+
+    <!-- Profile & Settings -->
+    <string name="profile_title">الملف الشخصي والخصوصية</string>
+    <string name="profile_subtitle">يبقى P2P القريب على الجهاز فقط. يزامن مرحّل الإنترنت المفاتيح المشفرة واسمك ورقم المستخدم فقط.</string>
+    <string name="profile_change_photo">تغيير الصورة</string>
+    <string name="profile_remove_photo">إزالة الصورة</string>
+    <string name="profile_nickname_label">الاسم المستعار</string>
+    <string name="profile_save_btn">حفظ الملف</string>
+    <string name="profile_saved_snackbar">تم حفظ الملف ومزامنته</string>
+    <string name="profile_user_number_title">رقم المستخدم المكون من 6 أرقام</string>
+    <string name="profile_user_number_desc">شارك هذا الرقم ليتمكن أي شخص في العالم من إضافتك عبر زر +.</string>
+    <string name="profile_notifications_title">تنبيهات الرسائل والاقتران</string>
+    <string name="profile_notifications_desc">إظهار الإشعارات للرسائل الواردة وطلبات الاقتران القريبة</string>
+    <string name="profile_dynamic_color_title">ألوان Material You الديناميكية</string>
+    <string name="profile_dynamic_color_desc">تكييف ألوان التطبيق مع خلفية جهازك</string>
+    <string name="profile_account_title">حساب مرحّل الإنترنت</string>
+    <string name="profile_signed_in_as">مسجل الدخول باسم %1$s (%2$s)</string>
+    <string name="profile_signout_btn">تسجيل الخروج من مرحّل الإنترنت</string>
+    <string name="profile_signed_out_msg">تم تسجيل الخروج من مرحّل الإنترنت</string>
+    <string name="profile_not_signed_in_desc">غير مسجل الدخول. استخدم إضافة شخص (+) أو تبويب الإنترنت لتسجيل الدخول بحساب Google للدردشة العالمية.</string>
+    <string name="profile_identity_title">الهوية التشفيرية</string>
+    <string name="profile_clear_history_btn">مسح كل السجل المحلي</string>
+    <string name="profile_clear_confirm_title">مسح كل السجل المحلي؟</string>
+    <string name="profile_clear_confirm_desc">يحذف هذا جميع المحادثات المحفوظة والرسائل والوسائط المخزنة على هذا الجهاز.</string>
+    <string name="profile_clear_confirm_btn">مسح الكل</string>
+    <string name="profile_cleared_snackbar">تم مسح سجل الدردشة المحلي</string>
+    <string name="profile_worldwide_title">الوضع العالمي ودون إنترنت</string>
+    <string name="profile_worldwide_desc">يعمل P2P القريب دون إنترنت في محيطك بدون خادم. يتيح لك وضع الإنترنت الدردشة عالمياً مع أي شخص بتشفير من طرف إلى طرف.</string>
+
+    <!-- Notifications -->
+    <string name="notif_channel_messages_name">الرسائل</string>
+    <string name="notif_channel_messages_desc">إشعارات الرسائل المشفرة الجديدة الواردة</string>
+    <string name="notif_channel_pairing_name">الاقتران القريب</string>
+    <string name="notif_channel_pairing_desc">تنبيهات لطلبات اتصال Bluetooth و Wi-Fi Direct الواردة</string>
+    <string name="notif_encrypted_subtext">مشفر من طرف إلى طرف</string>
+    <string name="notif_pairing_title">طلب اقتران قريب</string>
+    <string name="notif_pairing_body">يريد %1$s الاقتران بالقرب · الرمز %2$s</string>
+    <string name="empty_chats_title">لا توجد محادثات بعد</string>
+    <string name="empty_chats_subtitle">اضغط + لإضافة شخص برقم المستخدم المكون من 6 أرقام أو افتح بالقرب.</string>
+    <string name="empty_radar_title">جارٍ الفحص بالقرب…</string>
+    <string name="empty_radar_subtitle">تأكد من فتح NearChat على جهاز آخر قريب مع تشغيل Bluetooth و Wi-Fi.</string>
+
+    <!-- Extra UI & Accessibility -->
+    <string name="split_pane_empty">اختر محادثة أو اضغط + لبدء دردشة مشفرة</string>
+    <string name="ephemeral_short_saved">محفوظ</string>
+    <string name="ephemeral_short_10s">10ث</string>
+    <string name="ephemeral_short_30s">30ث</string>
+    <string name="ephemeral_short_5m">5د</string>
+    <string name="ephemeral_short_exit">عند الخروج</string>
+    <string name="room_local_default">غرفة محلية</string>
+    <string name="room_inet_default">غرفة مشفرة</string>
+    <string name="room_inet_name_placeholder">مثال: رحلة، فريق العمل</string>
+    <string name="room_invite_suggested">دعوة من نتائج البحث</string>
+    <string name="chat_conversation_fallback">محادثة</string>
+    <string name="chat_options_cd">خيارات المحادثة</string>
+    <string name="chat_e2ee_verify_cd">التحقق من التشفير</string>
+    <string name="chat_close_photo_cd">إغلاق الصورة</string>
+    <string name="chat_full_photo_cd">معاينة الصورة كاملة</string>
+    <string name="chat_shared_photo_cd">صورة مشتركة</string>
+    <string name="chat_clear_search_cd">مسح البحث</string>
+    <string name="chat_file_transferring">لا يزال نقل الملف جارياً.</string>
+    <string name="chat_file_missing">الملف لم يعد متوفراً على الجهاز.</string>
+    <string name="chat_file_open_error">تعذر فتح الملف.</string>
+    <string name="chat_file_no_app">لا يوجد تطبيق مثبت يمكنه فتح هذا النوع من الملفات.</string>
+    <string name="chat_file_open_chooser">فتح %1$s</string>
+    <string name="internet_e2ee_key_ready">مفتاح E2EE جاهز</string>
+    <string name="internet_public_key_id">معرّف مفتاحك العام: %1$s</string>
+    <string name="internet_encrypted_fallback">مشفر من طرف إلى طرف</string>
+    <string name="internet_search_empty_title">لا توجد دردشات إنترنت مطابقة</string>
+    <string name="internet_search_empty_desc">حاول مسح الفلتر أو اضغط + لإضافة شخص برقم المستخدم المكون من 6 أرقام.</string>
+    <string name="radar_dismiss_cd">إغلاق</string>
+    <string name="radar_disconnect_cd">قطع الاتصال</string>
+    <string name="radar_paused_title">الرادار متوقف</string>
+    <string name="profile_peer_id">معرّف القرين: %1$s…</string>
+    <string name="profile_e2ee_key_id">معرّف مفتاح E2EE: %1$s</string>
+    <string name="profile_notif_enabled_msg">تم تفعيل الإشعارات</string>
+    <string name="profile_notif_denied_msg">تم رفض إذن الإشعارات في إعدادات Android</string>
+    <string name="cd_avatar_photo">صورة رمزية</string>
+    <string name="cd_peer_avatar">صورة القرين</string>
+    <string name="cd_group_room">غرفة جماعية</string>
+
+    <!-- Phase 3: Monogram, Borders, Quests, Banner, Cropper -->
+    <string name="onboarding_use_monogram">استخدام الأحرف الأولى</string>
+    <string name="onboarding_avatar_border_title">إطار الصورة</string>
+    <string name="onboarding_avatar_border_hint">افتح إطارات متحركة إضافية بإكمال المهام في الملف الشخصي.</string>
+    <string name="cd_profile_banner">خلفية الملف الشخصي</string>
+    <string name="profile_change_banner">قص الخلفية</string>
+    <string name="profile_remove_banner">إزالة الخلفية</string>
+    <string name="profile_view_btn">عرض الملف</string>
+    <string name="crop_avatar_title">قص الصورة الرمزية</string>
+    <string name="crop_banner_title">قص خلفية الملف الشخصي</string>
+    <string name="crop_reset_btn">إعادة ضبط</string>
+    <string name="crop_gesture_hint">قرّب للتكبير أو اسحب لضبط إطار الصورة</string>
+    <string name="crop_load_error">تعذر تحميل الصورة المحددة</string>
+    <string name="crop_zoom_label">التكبير</string>
+    <string name="crop_apply_btn">تطبيق القص</string>
+
+    <string name="borders_section_title">إطارات الصور الرمزية</string>
+    <string name="borders_section_desc">أكمل المهام لفتح إطارات متوهجة. إطارات VIP تُفتح تلقائياً.</string>
+    <string name="quests_section_title">مهام الفتح</string>
+    <string name="quest_unlocked_chip">مفتوح · %1$s</string>
+    <string name="quest_unlocked_banner">اكتملت المهمة! تم فتح الإطار: %1$s</string>
+    <string name="border_classic_name">كلاسيكي</string>
+    <string name="border_classic_hint">الإطار الافتراضي للجميع</string>
+    <string name="border_emerald_name">نبض الزمرد</string>
+    <string name="border_emerald_hint">أرسل رسالة صوتية واحدة للفتح</string>
+    <string name="border_cyber_gold_name">الذهب السيبراني</string>
+    <string name="border_cyber_gold_hint">أنشئ ملصقاً مخصصاً واحداً للفتح</string>
+    <string name="border_aurora_name">شبكة الشفق</string>
+    <string name="border_aurora_hint">أرسل مستنداً واحداً للفتح</string>
+    <string name="border_crystal_name">هالة الكريستال</string>
+    <string name="border_crystal_hint">أرسل 10 رسائل مشفرة أو انضم إلى غرف</string>
+    <string name="border_diamond_name">منشور الماس</string>
+    <string name="border_diamond_hint">إطار ماسي متحرك حصري لحساب eyediamond89@gmail.com</string>
+    <string name="quest_voice_title">أول رسالة صوتية</string>
+    <string name="quest_voice_desc">اضغط مع الاستمرار على الميكروفون لإرسال رسالة صوتية</string>
+    <string name="quest_sticker_title">صانع الملصقات</string>
+    <string name="quest_sticker_desc">صمّم وأرسل ملصق صورة مخصص في الدردشة</string>
+    <string name="quest_document_title">ناقل المستندات</string>
+    <string name="quest_document_desc">شارك ملف مستند واحد عبر المرفقات</string>
+    <string name="quest_encrypted_title">خبير التشفير</string>
+    <string name="quest_encrypted_desc">أرسل رسائل مشفرة أو انضم إلى غرف (10 نقاط)</string>
+
+    <!-- Voice Notes, Read Checks, Stickers & Docs -->
+    <string name="chat_tap_open_doc">اضغط للفتح</string>
+    <string name="voice_mic_cd">اضغط مع الاستمرار لتسجيل الصوت</string>
+    <string name="voice_play_cd">تشغيل الرسالة الصوتية</string>
+    <string name="voice_pause_cd">إيقاف مؤقت للصوت</string>
+    <string name="voice_note_label">رسالة صوتية</string>
+    <string name="voice_hold_hint">اضغط باستمرار على الميكروفون أثناء التحدث، واتركه للإرسال</string>
+    <string name="voice_permission_denied">إذن الميكروفون مطلوب لتسجيل الرسائل الصوتية</string>
+    <string name="voice_record_error">تعذر بدء تسجيل الصوت على هذا الجهاز</string>
+    <string name="voice_slide_cancel_hint">اسحب لليسار للإلغاء</string>
+    <string name="status_sending_cd">جارٍ الإرسال</string>
+    <string name="status_sent_cd">تم الإرسال</string>
+    <string name="status_delivered_cd">تم التسليم</string>
+    <string name="status_read_cd">تمت القراءة</string>
+
+    <string name="stickers_drawer_title">الملصقات</string>
+    <string name="stickers_create_btn">إنشاء ملصق</string>
+    <string name="cd_custom_sticker">ملصق مخصص</string>
+    <string name="sticker_maker_title">صانع الملصقات داخل الدردشة</string>
+    <string name="sticker_maker_subtitle">اختر صورة، قصّها وأضف نصاً ثم أرسلها فوراً.</string>
+    <string name="sticker_pick_photo">اختر صورة</string>
+    <string name="sticker_shape_circle">دائري</string>
+    <string name="sticker_shape_rounded">مربع مستدير</string>
+    <string name="sticker_change_photo">تغيير الصورة</string>
+    <string name="sticker_label_input">نص الملصق (اختياري)</string>
+    <string name="sticker_label_hint">مثال: رائع!، سأعود</string>
+    <string name="sticker_save_send_btn">حفظ وإرسال</string>
+    <string name="sticker_wave_hi">مرحباً</string>
+    <string name="sticker_lock_shield">آمن E2EE</string>
+    <string name="sticker_gg_spark">ممتاز</string>
+    <string name="sticker_heart_pulse">حب</string>
+    <string name="sticker_coffee_chill">استرخاء</string>
+    <string name="sticker_rocket_go">انطلاق</string>
+    <string name="sticker_thumbs_mint">نجمة</string>
+    <string name="sticker_diamond_wow">ماس</string>
+
+    <!-- Typing Email Verification & Credits -->
+    <string name="email_verified_badge">البريد موثّق</string>
+    <string name="email_unverified_badge">البريد غير موثّق</string>
+    <string name="email_verify_send_btn">إرسال رابط التوثيق</string>
+    <string name="email_verify_check_btn">فحص الحالة</string>
+    <string name="email_verify_sent_msg">تم إرسال رسالة التوثيق. افتح الرابط في بريدك ثم اضغط فحص الحالة.</string>
+    <string name="email_verify_confirmed_msg">تم توثيق بريدك الإلكتروني!</string>
+    <string name="email_verify_pending_msg">لم يتم التوثيق بعد. يرجى التحقق من بريدك الوارد أولاً.</string>
+    <string name="email_check_title">التحقق الأمني للبريد الإلكتروني</string>
+    <string name="email_check_desc">أدخل رمز التحقق المكون من 4 أحرف لتأكيد البحث بكتابة البريد.</string>
+    <string name="email_check_code_label">الرمز</string>
+    <string name="email_check_invalid_format">يرجى إدخال عنوان بريد إلكتروني صحيح.</string>
+    <string name="email_check_wrong_code">رمز الأمان غير مطابق. أدخل الأحرف الـ 4 المعروضة.</string>
+
+    <string name="profile_credits_title">اعتمادات المطوّر</string>
+    <string name="profile_credits_body">Created and invented by EZRA vibe coder</string>
+</resources>

@@ -1,0 +1,384 @@
+<resources>
+    <string name="app_name">NearChat</string>
+    <string name="tagline_serverless">Mesej peer-to-peer luar talian</string>
+
+    <!-- Navigation -->
+    <string name="nav_chats">Sembang</string>
+    <string name="nav_radar">Berdekatan</string>
+    <string name="nav_internet">Internet</string>
+    <string name="nav_profile">Profil</string>
+
+    <!-- Startup Language Selection -->
+    <string name="lang_picker_badge">7 Bahasa Tersedia</string>
+    <string name="lang_picker_title">Pilih Bahasa Anda</string>
+    <string name="lang_picker_subtitle">Pilih bahasa untuk digunakan dalam NearChat. Anda boleh menukarnya bila-bila masa dalam Profil.</string>
+    <string name="lang_picker_continue">Teruskan</string>
+    <string name="lang_dialog_title">Pilih Bahasa</string>
+    <string name="lang_current_label">Bahasa Aplikasi</string>
+    <string name="lang_change_hint">Ketik untuk menukar antara 7 bahasa</string>
+
+    <!-- Onboarding -->
+    <string name="onboarding_badge">P2P Tanpa Pelayan &amp; E2EE Global</string>
+    <string name="onboarding_title">Selamat Datang ke NearChat</string>
+    <string name="onboarding_subtitle">Bersembang berdekatan melalui Bluetooth &amp; Wi-Fi Direct tanpa pelayan, atau mesej seluruh dunia melalui Geganti Internet disulitkan.</string>
+    <string name="onboarding_choose_photo">Pilih Foto</string>
+    <string name="onboarding_use_emoji">Guna Emoji</string>
+    <string name="onboarding_nickname_label">Nama samaran anda</string>
+    <string name="onboarding_nickname_hint">Nama yang dilihat orang lain</string>
+    <string name="onboarding_avatar_badge">Lencana Avatar</string>
+    <string name="onboarding_accent_color">Warna Aksen</string>
+    <string name="onboarding_continue">Teruskan ke NearChat</string>
+    <string name="onboarding_default_name">Rakan Berdekatan</string>
+
+    <!-- Chats List & Joined Search -->
+    <string name="chats_subtitle">P2P Berdekatan &amp; Internet E2EE</string>
+    <string name="chats_connected_count">%1$d disambung</string>
+    <string name="chats_radar_active">Radar aktif</string>
+    <string name="chats_offline_radar">Luar talian · Ketik Radar</string>
+    <string name="chats_search_placeholder">Cari kenalan atau bilik yang disertai, atau #ID</string>
+    <string name="filter_all">Semua</string>
+    <string name="filter_people">Kenalan</string>
+    <string name="filter_rooms">Bilik</string>
+    <string name="filter_nearby">Berdekatan</string>
+    <string name="filter_internet">Internet</string>
+    <string name="chats_empty_title">Tiada perbualan lagi</string>
+    <string name="chats_empty_subtitle">Ketik + di bawah untuk menambah kenalan di seluruh dunia dengan Nombor Pengguna 6 digit, atau buka Berdekatan untuk sambungan luar talian.</string>
+    <string name="chats_empty_filtered_title">Tiada sembang tersimpan yang sepadan</string>
+    <string name="chats_empty_filtered_subtitle">Carian ini menapis kenalan dan bilik yang telah anda sertai. Ketik + di bawah untuk menambah kenalan baharu.</string>
+    <string name="chats_empty_add_person">Tambah Kenalan</string>
+    <string name="chats_empty_find_nearby">Cari Berdekatan</string>
+    <string name="chats_tap_to_start">Ketik untuk mula bersembang</string>
+    <string name="chats_badge_net">Net</string>
+    <string name="chats_badge_p2p">P2P</string>
+    <string name="fab_quick_actions_cd">Tindakan pantas dan tambah kenalan</string>
+
+    <!-- Bottom '+' Quick Actions & Add Person -->
+    <string name="sheet_quick_actions_title">Mula Mesej</string>
+    <string name="sheet_quick_actions_subtitle">Tambah kenalan seluruh dunia atau cipta bilik disulitkan</string>
+    <string name="action_add_person">Tambah Kenalan</string>
+    <string name="action_add_person_desc">Cari melalui Nombor Pengguna 6 digit, e-mel, atau nama</string>
+    <string name="action_find_nearby">Cari Rakan Berdekatan</string>
+    <string name="action_find_nearby_desc">Imbas peranti Bluetooth &amp; Wi-Fi Direct luar talian</string>
+    <string name="action_new_local_room">Bilik Kumpulan Tempatan Baharu</string>
+    <string name="action_new_local_room_desc">Sembang kumpulan luar talian untuk peranti berdekatan</string>
+    <string name="action_new_internet_room">Bilik Internet E2EE Baharu</string>
+    <string name="action_new_internet_room_desc">Bilik global disulitkan dengan kod jemputan</string>
+    <string name="action_join_room_code">Sertai Bilik dengan Kod</string>
+    <string name="action_join_room_code_desc">Masukkan kod bilik untuk menyertai bilik E2EE global</string>
+
+    <string name="add_person_title">Tambah Kenalan</string>
+    <string name="add_person_subtitle">Cari seluruh dunia menggunakan Nombor Pengguna 6 digit, e-mel, atau nama samaran.</string>
+    <string name="add_person_your_id">Nombor Pengguna Anda</string>
+    <string name="action_copy">Salin</string>
+    <string name="copied_user_number">Nombor Pengguna disalin</string>
+    <string name="add_person_input_label">Nombor Pengguna, e-mel, atau nama</string>
+    <string name="add_person_input_placeholder">cth. 482910 atau nama</string>
+    <string name="add_person_find_btn">Cari</string>
+    <string name="add_person_results_header">Kenalan Ditemui</string>
+    <string name="add_person_no_results">Tiada pengguna sepadan. Semak Nombor Pengguna 6 digit atau nama samaran.</string>
+    <string name="add_person_signin_required">Log masuk dengan Google untuk mencari dan menambah kenalan seluruh dunia melalui Geganti Internet disulitkan.</string>
+    <string name="add_person_chat_btn">Sembang</string>
+
+    <!-- Nearby Radar -->
+    <string name="radar_title">Radar Berdekatan</string>
+    <string name="radar_subtitle">Jaringan Bluetooth &amp; Wi-Fi Direct</string>
+    <string name="radar_host_room">Hos Bilik</string>
+    <string name="radar_visible_as">Kelihatan sebagai \"%1$s\"</string>
+    <string name="radar_paused">Imbasan Dijeda</string>
+    <string name="radar_stats">%1$d disambung · %2$d berdekatan</string>
+    <string name="radar_enable_nearby">Aktifkan Berdekatan</string>
+    <string name="radar_pause">Jeda Radar</string>
+    <string name="radar_go_discoverable">Jadi Kelihatan</string>
+    <string name="radar_perm_title">Kebenaran Berdekatan Diperlukan</string>
+    <string name="radar_perm_desc">NearChat menggunakan Bluetooth dan Wi-Fi Direct semata-mata untuk mengesan dan menghantar mesej peranti berdekatan tanpa pelayan.</string>
+    <string name="radar_perm_cta">Beri Akses Berdekatan</string>
+    <string name="radar_bt_wifi_off">Bluetooth &amp; Wi-Fi dimatikan</string>
+    <string name="radar_bt_off">Bluetooth dimatikan</string>
+    <string name="radar_wifi_off">Wi-Fi dimatikan</string>
+    <string name="radar_radios_hint">Hidupkan kedua-dua Bluetooth dan Wi-Fi untuk carian tanpa pelayan yang stabil.</string>
+    <string name="radar_bt_settings">Tetapan Bluetooth</string>
+    <string name="radar_wifi_settings">Tetapan Wi-Fi</string>
+    <string name="radar_connected_peers">Peranti Disambung (%1$d)</string>
+    <string name="radar_local_rooms">Bilik Kumpulan Tempatan (%1$d)</string>
+    <string name="radar_nearby_devices">Peranti Berdekatan (%1$d)</string>
+    <string name="radar_listening">Mendengar peranti berdekatan…</string>
+    <string name="radar_listening_hint">Pastikan NearChat dibuka pada peranti lain berdekatan untuk berpasangan terus.</string>
+    <string name="radar_paused_hint">Ketik Jadi Kelihatan di atas untuk mengimbas peranti berdekatan.</string>
+    <string name="radar_connected_via_p2p">Disambung terus melalui P2P</string>
+    <string name="radar_tap_connect">Ketik Sambung untuk sahkan</string>
+    <string name="radar_hosted_by">Dihoskan oleh %1$s · Kod %2$s</string>
+    <string name="action_chat">Sembang</string>
+    <string name="action_connect">Sambung</string>
+    <string name="action_join">Sertai</string>
+
+    <!-- Internet Relay -->
+    <string name="internet_title">Geganti Internet</string>
+    <string name="internet_subtitle">Sembang disulitkan hujung-ke-hujung seluruh dunia</string>
+    <string name="internet_e2ee_active">E2EE Aktif</string>
+    <string name="internet_search_joined_placeholder">Cari sembang Internet disertai atau #ID</string>
+    <string name="internet_gate_title">Geganti Internet Disulitkan</string>
+    <string name="internet_gate_desc">Bersembang ke seluruh dunia melalui Wi-Fi atau data mudah alih apabila di luar julat Bluetooth. Semua mesej disulitkan pada peranti anda.</string>
+    <string name="internet_gate_crypto">ECDH P-256 + AES-256-GCM disokong perkakasan</string>
+    <string name="internet_gate_nearby_note">Sembang P2P Bluetooth/Wi-Fi Direct kekal tanpa pelayan dan berfungsi tanpa log masuk.</string>
+    <string name="internet_signin_cta">Log masuk dengan Google</string>
+    <string name="internet_signing_in">Sedang log masuk…</string>
+    <string name="internet_chats_header">SEMBANG INTERNET DISERTAI</string>
+    <string name="internet_empty_title">Tiada sembang Internet lagi</string>
+    <string name="internet_empty_desc">Ketik + untuk menambah kenalan di seluruh dunia melalui Nombor Pengguna 6 digit, atau sertai bilik dengan kod.</string>
+    <string name="internet_worldwide_tip">Ya—anda boleh bersembang ke seluruh dunia melalui internet dengan E2EE penuh.</string>
+
+    <!-- Chat Detail & Dialogs -->
+    <string name="chat_back_cd">Kembali ke sembang</string>
+    <string name="chat_e2ee_internet">Geganti Internet E2EE</string>
+    <string name="chat_e2ee_internet_room">Bilik Internet E2EE %1$s</string>
+    <string name="chat_signin_to_send">Log masuk di tab Internet untuk hantar</string>
+    <string name="chat_room_peers">Bilik %1$s · %2$d rakan</string>
+    <string name="chat_room_no_peers">Bilik %1$s · Tiada rakan berdekatan</string>
+    <string name="chat_connected_p2p">Disambung melalui E2EE P2P</string>
+    <string name="chat_offline_saved">Luar talian · Sejarah disimpan</string>
+    <string name="chat_banner_internet_signin">Log masuk dengan Google di tab Internet untuk menyambung semula sembang awan.</string>
+    <string name="chat_banner_room_empty">Tiada rakan berdekatan buat masa ini. Mesej menunggu sambungan.</string>
+    <string name="chat_banner_peer_offline">%1$s di luar julat. Pasangkan di tab Berdekatan untuk sembang langsung.</string>
+    <string name="chat_placeholder_internet">Mesej disulitkan…</string>
+    <string name="chat_placeholder_nearby">Mesej berdekatan…</string>
+    <string name="chat_send_cd">Hantar mesej</string>
+    <string name="chat_attach_photo_cd">Hantar foto</string>
+    <string name="chat_attach_file_cd">Hantar fail</string>
+    <string name="chat_menu_safety">Sahkan nombor keselamatan</string>
+    <string name="chat_menu_timer">Pemasa mesej hilang</string>
+    <string name="chat_menu_delete">Padam perbualan</string>
+    <string name="chat_delete_title">Padam Perbualan?</string>
+    <string name="chat_delete_desc">Ini memadamkan sejarah sembang tempatan yang disimpan untuk perbualan ini.</string>
+    <string name="chat_receiving_photo">Menerima foto…</string>
+    <string name="chat_not_delivered">Tidak dihantar</string>
+    <string name="action_delete">Padam</string>
+    <string name="action_cancel">Batal</string>
+    <string name="action_done">Selesai</string>
+    <string name="action_accept">Terima</string>
+    <string name="action_decline">Tolak</string>
+    <string name="action_send">Hantar</string>
+    <string name="action_attach_photo">Hantar foto</string>
+    <string name="action_attach_file">Hantar fail</string>
+    <string name="action_ephemeral_timer">Mesej sementara</string>
+    <string name="action_create_room">Bilik Kumpulan Baharu</string>
+    <string name="action_start_radar">Jadi Kelihatan</string>
+    <string name="action_stop_radar">Jeda Radar</string>
+    <string name="action_grant_permissions">Aktifkan Akses Berdekatan</string>
+
+    <string name="ephemeral_title">Mesej Sementara</string>
+    <string name="ephemeral_subtitle">Pilih berapa lama mesej baharu kekal sebelum dipadam automatik.</string>
+    <string name="ephemeral_off_title">Mati (Disimpan tempatan)</string>
+    <string name="ephemeral_off_desc">Mesej kekal dalam sejarah peranti anda.</string>
+    <string name="ephemeral_10s_title">10 saat</string>
+    <string name="ephemeral_10s_desc">Dipadam automatik 10 saat selepas dihantar/diterima.</string>
+    <string name="ephemeral_30s_title">30 saat</string>
+    <string name="ephemeral_30s_desc">Dipadam automatik 30 saat selepas dihantar/diterima.</string>
+    <string name="ephemeral_5m_title">5 minit</string>
+    <string name="ephemeral_5m_desc">Dipadam automatik 5 minit selepas dihantar/diterima.</string>
+    <string name="ephemeral_exit_title">Apabila putus sambungan</string>
+    <string name="ephemeral_exit_desc">Dipadam automatik apabila pautan ditutup.</string>
+
+    <string name="pairing_incoming_title">Permintaan Pasangan Masuk</string>
+    <string name="pairing_confirm_title">Sahkan Pemasangan</string>
+    <string name="pairing_wants_connect">%1$s mahu menyambung terus melalui P2P Berdekatan.</string>
+    <string name="pairing_code_label">KOD PENGESAHAN</string>
+    <string name="pairing_verify_title">Sahkan Sambungan</string>
+    <string name="pairing_verify_hint">Pastikan kod 4 digit ini sepadan pada kedua-dua peranti sebelum bersembang.</string>
+    <string name="e2ee_badge_label">Disulitkan Hujung-ke-Hujung</string>
+
+    <string name="room_create_local_title">Bilik Kumpulan Tempatan Baharu</string>
+    <string name="room_create_local_desc">Sesiapa berdekatan yang disambung boleh menemui dan menyertai bilik tanpa pelayan ini.</string>
+    <string name="room_create_inet_title">Bilik Internet E2EE Baharu</string>
+    <string name="room_create_inet_desc">Mencipta bilik awan disulitkan dengan kod bilik boleh kongsi.</string>
+    <string name="room_name_label">Nama bilik</string>
+    <string name="room_name_placeholder">cth. Kumpulan Kembara, Meja Belajar</string>
+    <string name="room_create_btn">Cipta Bilik</string>
+    <string name="room_join_title">Sertai Bilik Internet</string>
+    <string name="room_join_desc">Masukkan kod bilik yang dikongsi oleh pencipta bilik.</string>
+    <string name="room_code_label">Kod bilik</string>
+    <string name="room_join_btn">Sertai Bilik</string>
+
+    <string name="safety_room_title">Penyulitan Bilik</string>
+    <string name="safety_dm_title">Sahkan Nombor Keselamatan</string>
+    <string name="safety_room_desc">Mesej dalam %1$s (%2$s) disulitkan hujung-ke-hujung dengan kunci bilik AES-256-GCM.</string>
+    <string name="safety_dm_desc">Sembang %1$s anda dengan %2$s disulitkan hujung-ke-hujung menggunakan ECDH P-256 dan AES-256-GCM.</string>
+    <string name="safety_room_code_label">KOD JEMPUTAN BILIK</string>
+    <string name="safety_fingerprint_label">CAP JARI KESELAMATAN</string>
+    <string name="safety_compare_hint">Bandingkan 60 digit nombor keselamatan ini dengan %1$s untuk mengesahkan tiada pintasan.</string>
+    <string name="safety_pending_hint">Menunggu pertukaran kunci awam selesai.</string>
+
+    <!-- Profile & Settings -->
+    <string name="profile_title">Profil &amp; Privasi</string>
+    <string name="profile_subtitle">P2P Berdekatan kekal pada peranti sahaja. Geganti Internet hanya menyegerakkan kunci disulitkan, nama samaran, dan Nombor Pengguna.</string>
+    <string name="profile_change_photo">Tukar Foto</string>
+    <string name="profile_remove_photo">Buang Foto</string>
+    <string name="profile_nickname_label">Nama samaran</string>
+    <string name="profile_save_btn">Simpan Profil</string>
+    <string name="profile_saved_snackbar">Profil disimpan &amp; disegerakkan</string>
+    <string name="profile_user_number_title">Nombor Pengguna 6 Digit Anda</string>
+    <string name="profile_user_number_desc">Kongsi nombor ini supaya sesiapa di seluruh dunia boleh menambah anda melalui butang +.</string>
+    <string name="profile_notifications_title">Makluman Mesej &amp; Pasangan</string>
+    <string name="profile_notifications_desc">Tunjukkan pemberitahuan untuk mesej masuk baharu dan permintaan berpasangan Berdekatan</string>
+    <string name="profile_dynamic_color_title">Warna Dinamik Material You</string>
+    <string name="profile_dynamic_color_desc">Sesuaikan warna aplikasi dengan hiasan latar Android anda</string>
+    <string name="profile_account_title">Akaun Geganti Internet</string>
+    <string name="profile_signed_in_as">Log masuk sebagai %1$s (%2$s)</string>
+    <string name="profile_signout_btn">Log Keluar Geganti Internet</string>
+    <string name="profile_signed_out_msg">Telah log keluar dari Geganti Internet</string>
+    <string name="profile_not_signed_in_desc">Belum log masuk. Gunakan Tambah Kenalan (+) atau tab Internet untuk log masuk dengan Google bagi sembang seluruh dunia.</string>
+    <string name="profile_identity_title">Identiti Kriptografi</string>
+    <string name="profile_clear_history_btn">Padam Semua Sejarah Tempatan</string>
+    <string name="profile_clear_confirm_title">Padam Semua Sejarah Tempatan?</string>
+    <string name="profile_clear_confirm_desc">Ini memadamkan semua perbualan tersimpan, mesej, dan fail media pada peranti ini.</string>
+    <string name="profile_clear_confirm_btn">Padam Semua</string>
+    <string name="profile_cleared_snackbar">Sejarah sembang tempatan dipadam</string>
+    <string name="profile_worldwide_title">Mod Seluruh Dunia &amp; Luar Talian</string>
+    <string name="profile_worldwide_desc">P2P Berdekatan berfungsi luar talian berdekatan anda tanpa pelayan. Mod Internet membolehkan anda bersembang ke seluruh dunia dengan penyulitan hujung-ke-hujung.</string>
+
+    <!-- Notifications -->
+    <string name="notif_channel_messages_name">Mesej</string>
+    <string name="notif_channel_messages_desc">Pemberitahuan untuk mesej disulitkan baharu yang masuk</string>
+    <string name="notif_channel_pairing_name">Pemasangan Berdekatan</string>
+    <string name="notif_channel_pairing_desc">Makluman untuk permintaan sambungan Bluetooth dan Wi-Fi Direct</string>
+    <string name="notif_encrypted_subtext">Disulitkan Hujung-ke-Hujung</string>
+    <string name="notif_pairing_title">Permintaan Pasangan Berdekatan</string>
+    <string name="notif_pairing_body">%1$s mahu berpasangan berdekatan · Kod %2$s</string>
+    <string name="empty_chats_title">Tiada perbualan lagi</string>
+    <string name="empty_chats_subtitle">Ketik + untuk menambah kenalan dengan Nombor Pengguna 6 digit atau buka Berdekatan.</string>
+    <string name="empty_radar_title">Mengimbas berdekatan…</string>
+    <string name="empty_radar_subtitle">Pastikan NearChat dibuka pada peranti lain berdekatan dengan Bluetooth dan Wi-Fi dihidupkan.</string>
+
+    <!-- Extra UI & Accessibility -->
+    <string name="split_pane_empty">Pilih perbualan atau ketik + untuk memulakan sembang disulitkan</string>
+    <string name="ephemeral_short_saved">Disimpan</string>
+    <string name="ephemeral_short_10s">10s</string>
+    <string name="ephemeral_short_30s">30s</string>
+    <string name="ephemeral_short_5m">5m</string>
+    <string name="ephemeral_short_exit">Bila keluar</string>
+    <string name="room_local_default">Bilik Tempatan</string>
+    <string name="room_inet_default">Bilik Disulitkan</string>
+    <string name="room_inet_name_placeholder">cth. Percutian, Projek Pasukan</string>
+    <string name="room_invite_suggested">Jemput daripada hasil carian</string>
+    <string name="chat_conversation_fallback">Perbualan</string>
+    <string name="chat_options_cd">Pilihan perbualan</string>
+    <string name="chat_e2ee_verify_cd">Sahkan penyulitan hujung-ke-hujung</string>
+    <string name="chat_close_photo_cd">Tutup foto</string>
+    <string name="chat_full_photo_cd">Pratonton foto penuh</string>
+    <string name="chat_shared_photo_cd">Foto dikongsi</string>
+    <string name="chat_clear_search_cd">Kosongkan carian</string>
+    <string name="chat_file_transferring">Fail masih dipindahkan.</string>
+    <string name="chat_file_missing">Fail tiada lagi pada peranti.</string>
+    <string name="chat_file_open_error">Tidak dapat membuka fail.</string>
+    <string name="chat_file_no_app">Tiada aplikasi terpasang boleh membuka jenis fail ini.</string>
+    <string name="chat_file_open_chooser">Buka %1$s</string>
+    <string name="internet_e2ee_key_ready">Kunci E2EE sedia</string>
+    <string name="internet_public_key_id">ID kunci awam anda: %1$s</string>
+    <string name="internet_encrypted_fallback">Disulitkan hujung-ke-hujung</string>
+    <string name="internet_search_empty_title">Tiada sembang Internet sepadan</string>
+    <string name="internet_search_empty_desc">Cuba kosongkan penapis atau ketik + untuk menambah kenalan dengan Nombor Pengguna 6 digit.</string>
+    <string name="radar_dismiss_cd">Tutup</string>
+    <string name="radar_disconnect_cd">Putuskan rakan</string>
+    <string name="radar_paused_title">Radar dijeda</string>
+    <string name="profile_peer_id">ID Rakan: %1$s…</string>
+    <string name="profile_e2ee_key_id">ID Kunci E2EE: %1$s</string>
+    <string name="profile_notif_enabled_msg">Pemberitahuan diaktifkan</string>
+    <string name="profile_notif_denied_msg">Kebenaran pemberitahuan ditolak dalam tetapan Android</string>
+    <string name="cd_avatar_photo">Foto avatar</string>
+    <string name="cd_peer_avatar">Avatar rakan</string>
+    <string name="cd_group_room">Bilik kumpulan</string>
+
+    <!-- Phase 3: Monogram, Borders, Quests, Banner, Cropper -->
+    <string name="onboarding_use_monogram">Guna Monogram</string>
+    <string name="onboarding_avatar_border_title">Bingkai Avatar</string>
+    <string name="onboarding_avatar_border_hint">Buka bingkai beranimasi dengan melengkapkan Misi di Profil.</string>
+    <string name="cd_profile_banner">Latar belakang profil</string>
+    <string name="profile_change_banner">Pangkas Latar</string>
+    <string name="profile_remove_banner">Buang Latar</string>
+    <string name="profile_view_btn">Lihat Profil</string>
+    <string name="crop_avatar_title">Pangkas Foto Avatar</string>
+    <string name="crop_banner_title">Pangkas Latar Belakang Profil</string>
+    <string name="crop_reset_btn">Set Semula</string>
+    <string name="crop_gesture_hint">Cubit untuk zum atau seret untuk membingkaikan foto</string>
+    <string name="crop_load_error">Tidak dapat memuatkan imej yang dipilih</string>
+    <string name="crop_zoom_label">Zum</string>
+    <string name="crop_apply_btn">Gunakan</string>
+
+    <string name="borders_section_title">Bingkai Avatar</string>
+    <string name="borders_section_desc">Lengkapkan misi untuk membuka bingkai bercahaya. Bingkai VIP dibuka secara automatik.</string>
+    <string name="quests_section_title">Misi Buka Kunci</string>
+    <string name="quest_unlocked_chip">Dibuka · %1$s</string>
+    <string name="quest_unlocked_banner">Misi selesai! Bingkai dibuka: %1$s</string>
+    <string name="border_classic_name">Klasik</string>
+    <string name="border_classic_hint">Gelang lalai dibuka untuk semua</string>
+    <string name="border_emerald_name">Denyut Zamrud</string>
+    <string name="border_emerald_hint">Hantar 1 nota suara untuk buka kunci</string>
+    <string name="border_cyber_gold_name">Emas Siber</string>
+    <string name="border_cyber_gold_hint">Cipta 1 pelekat tersuai untuk buka kunci</string>
+    <string name="border_aurora_name">Jejaring Aurora</string>
+    <string name="border_aurora_hint">Hantar 1 fail dokumen untuk buka kunci</string>
+    <string name="border_crystal_name">Halo Kristal</string>
+    <string name="border_crystal_hint">Hantar 10 mesej disulitkan atau sertai bilik</string>
+    <string name="border_diamond_name">Prisma Berlian</string>
+    <string name="border_diamond_hint">Bingkai Berlian beranimasi eksklusif untuk eyediamond89@gmail.com</string>
+    <string name="quest_voice_title">Nota Suara Pertama</string>
+    <string name="quest_voice_desc">Tahan butang mikrofon untuk menghantar 1 nota suara</string>
+    <string name="quest_sticker_title">Pencipta Pelekat</string>
+    <string name="quest_sticker_desc">Reka dan hantar 1 pelekat foto tersuai dalam sembang</string>
+    <string name="quest_document_title">Penghantar Dokumen</string>
+    <string name="quest_document_desc">Kongsi 1 fail dokumen melalui lampiran</string>
+    <string name="quest_encrypted_title">Veteran Sifer</string>
+    <string name="quest_encrypted_desc">Hantar mesej disulitkan atau sertai bilik (10 mata)</string>
+
+    <!-- Voice Notes, Read Checks, Stickers & Docs -->
+    <string name="chat_tap_open_doc">Ketik untuk buka</string>
+    <string name="voice_mic_cd">Tahan untuk rakam suara</string>
+    <string name="voice_play_cd">Mainkan nota suara</string>
+    <string name="voice_pause_cd">Jedakan nota suara</string>
+    <string name="voice_note_label">Nota suara</string>
+    <string name="voice_hold_hint">Tahan butang mikrofon semasa bercakap, lepas untuk hantar</string>
+    <string name="voice_permission_denied">Kebenaran mikrofon diperlukan untuk merakam nota suara</string>
+    <string name="voice_record_error">Tidak dapat memulakan rakaman audio pada peranti ini</string>
+    <string name="voice_slide_cancel_hint">Leret ke kiri untuk batal</string>
+    <string name="status_sending_cd">Menghantar</string>
+    <string name="status_sent_cd">Dihantar</string>
+    <string name="status_delivered_cd">Diterima</string>
+    <string name="status_read_cd">Dibaca</string>
+
+    <string name="stickers_drawer_title">Pelekat</string>
+    <string name="stickers_create_btn">Cipta Pelekat</string>
+    <string name="cd_custom_sticker">Pelekat tersuai</string>
+    <string name="sticker_maker_title">Pembuat Pelekat Dalam Sembang</string>
+    <string name="sticker_maker_subtitle">Pilih foto, cubit &amp; bingkaikan potongan, tambah label dan hantar.</string>
+    <string name="sticker_pick_photo">Pilih Foto</string>
+    <string name="sticker_shape_circle">Bulatan</string>
+    <string name="sticker_shape_rounded">Bucu Bulat</string>
+    <string name="sticker_change_photo">Tukar Foto</string>
+    <string name="sticker_label_input">Kapsyen pelekat (pilihan)</string>
+    <string name="sticker_label_hint">cth. MANTAP!, OTW</string>
+    <string name="sticker_save_send_btn">Simpan &amp; Hantar</string>
+    <string name="sticker_wave_hi">Lambai Hai</string>
+    <string name="sticker_lock_shield">Selamat E2EE</string>
+    <string name="sticker_gg_spark">GG Kilat</string>
+    <string name="sticker_heart_pulse">Sayang</string>
+    <string name="sticker_coffee_chill">Santai</string>
+    <string name="sticker_rocket_go">Roket</string>
+    <string name="sticker_thumbs_mint">Bintang</string>
+    <string name="sticker_diamond_wow">Berlian</string>
+
+    <!-- Typing Email Verification & Credits -->
+    <string name="email_verified_badge">E-mel Disahkan</string>
+    <string name="email_unverified_badge">E-mel Belum Disahkan</string>
+    <string name="email_verify_send_btn">Hantar Pautan Pengesahan</string>
+    <string name="email_verify_check_btn">Semak Status</string>
+    <string name="email_verify_sent_msg">E-mel pengesahan dihantar. Buka pautan dalam peti masuk anda, kemudian ketik Semak Status.</string>
+    <string name="email_verify_confirmed_msg">E-mel anda telah disahkan!</string>
+    <string name="email_verify_pending_msg">Belum disahkan. Sila semak peti masuk e-mel anda dahulu.</string>
+    <string name="email_check_title">Pengesahan Keselamatan E-mel</string>
+    <string name="email_check_desc">Masukkan kod pengesahan 4 aksara di bawah untuk carian e-mel yang ditaip.</string>
+    <string name="email_check_code_label">Kod</string>
+    <string name="email_check_invalid_format">Sila masukkan alamat e-mel yang sah.</string>
+    <string name="email_check_wrong_code">Kod keselamatan tidak sepadan. Sila masukkan 4 aksara yang ditunjukkan.</string>
+
+    <string name="profile_credits_title">Kredit Pembangun</string>
+    <string name="profile_credits_body">Created and invented by EZRA vibe coder</string>
+</resources>

@@ -1,0 +1,6 @@
+{
+  "name": "NearChat",
+  "description": "Serverless peer-to-peer chat app using Bluetooth and Wi-Fi Direct for offline 1-on-1 chats, local group rooms, disappearing messages, and photo/file sharing.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

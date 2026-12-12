@@ -1,0 +1,384 @@
+<resources>
+    <string name="app_name">NearChat</string>
+    <string name="tagline_serverless">オフラインP2Pメッセージング</string>
+
+    <!-- Navigation -->
+    <string name="nav_chats">チャット</string>
+    <string name="nav_radar">近く</string>
+    <string name="nav_internet">ネット</string>
+    <string name="nav_profile">プロフィール</string>
+
+    <!-- Startup Language Selection -->
+    <string name="lang_picker_badge">7言語に対応</string>
+    <string name="lang_picker_title">言語を選択</string>
+    <string name="lang_picker_subtitle">NearChatで使用する言語を選んでください。プロフィールからいつでも変更できます。</string>
+    <string name="lang_picker_continue">続ける</string>
+    <string name="lang_dialog_title">言語を選択</string>
+    <string name="lang_current_label">アプリの言語</string>
+    <string name="lang_change_hint">タップして7つの言語から切り替え</string>
+
+    <!-- Onboarding -->
+    <string name="onboarding_badge">サーバー不要P2P &amp; 世界中E2EE</string>
+    <string name="onboarding_title">NearChatへようこそ</string>
+    <string name="onboarding_subtitle">近くの相手とはBluetoothやWi-Fi Directでサーバーなし通信。世界中の相手とは暗号化インターネットリレーで会話できます。</string>
+    <string name="onboarding_choose_photo">写真を選ぶ</string>
+    <string name="onboarding_use_emoji">絵文字を使う</string>
+    <string name="onboarding_nickname_label">ニックネーム</string>
+    <string name="onboarding_nickname_hint">他の人に表示される名前</string>
+    <string name="onboarding_avatar_badge">アバターバッジ</string>
+    <string name="onboarding_accent_color">アクセントカラー</string>
+    <string name="onboarding_continue">NearChatを始める</string>
+    <string name="onboarding_default_name">NearChatフレンド</string>
+
+    <!-- Chats List & Joined Search -->
+    <string name="chats_subtitle">近距離P2P &amp; E2EEネット</string>
+    <string name="chats_connected_count">%1$d台接続中</string>
+    <string name="chats_radar_active">レーダー稼働中</string>
+    <string name="chats_offline_radar">オフライン · 近くを開く</string>
+    <string name="chats_search_placeholder">参加済みの相手・ルーム・#IDを検索</string>
+    <string name="filter_all">すべて</string>
+    <string name="filter_people">相手</string>
+    <string name="filter_rooms">ルーム</string>
+    <string name="filter_nearby">近く</string>
+    <string name="filter_internet">ネット</string>
+    <string name="chats_empty_title">まだ会話がありません</string>
+    <string name="chats_empty_subtitle">下の「+」から6桁のユーザー番号で世界中の相手を追加するか、「近く」タブでオフライン接続できます。</string>
+    <string name="chats_empty_filtered_title">一致する保存済みチャットがありません</string>
+    <string name="chats_empty_filtered_subtitle">この検索は参加済み・保存済みの相手やルームを絞り込みます。新しい相手を追加するには下の「+」をタップしてください。</string>
+    <string name="chats_empty_add_person">人を追加</string>
+    <string name="chats_empty_find_nearby">近くを探す</string>
+    <string name="chats_tap_to_start">タップしてチャットを開始</string>
+    <string name="chats_badge_net">Net</string>
+    <string name="chats_badge_p2p">P2P</string>
+    <string name="fab_quick_actions_cd">クイック操作と人を追加</string>
+
+    <!-- Bottom '+' Quick Actions & Add Person -->
+    <string name="sheet_quick_actions_title">チャットを開始</string>
+    <string name="sheet_quick_actions_subtitle">世界中の相手を追加、または暗号化ルームを作成</string>
+    <string name="action_add_person">人を追加</string>
+    <string name="action_add_person_desc">6桁のユーザー番号、メール、またはニックネームで検索</string>
+    <string name="action_find_nearby">近くの端末を探す</string>
+    <string name="action_find_nearby_desc">BluetoothとWi-Fi Directでオフライン検索</string>
+    <string name="action_new_local_room">新しいローカルルーム</string>
+    <string name="action_new_local_room_desc">近くの端末向けのオフライングループチャット</string>
+    <string name="action_new_internet_room">新しいE2EEネットルーム</string>
+    <string name="action_new_internet_room_desc">招待コード付きの暗号化グローバルルーム</string>
+    <string name="action_join_room_code">コードで参加</string>
+    <string name="action_join_room_code_desc">招待コードを入力してグローバルE2EEルームに参加</string>
+
+    <string name="add_person_title">人を追加</string>
+    <string name="add_person_subtitle">6桁のユーザー番号、メールアドレス、またはニックネームで世界中から検索。</string>
+    <string name="add_person_your_id">あなたのユーザー番号</string>
+    <string name="action_copy">コピー</string>
+    <string name="copied_user_number">ユーザー番号をコピーしました</string>
+    <string name="add_person_input_label">ユーザー番号・メール・ニックネーム</string>
+    <string name="add_person_input_placeholder">例: 482910 または名前</string>
+    <string name="add_person_find_btn">検索</string>
+    <string name="add_person_results_header">見つかったユーザー</string>
+    <string name="add_person_no_results">一致するユーザーが見つかりません。6桁の番号や名前をご確認ください。</string>
+    <string name="add_person_signin_required">暗号化ネットリレーで世界中の相手を検索・追加するにはGoogleでサインインしてください。</string>
+    <string name="add_person_chat_btn">チャット</string>
+
+    <!-- Nearby Radar -->
+    <string name="radar_title">近距離レーダー</string>
+    <string name="radar_subtitle">Bluetooth &amp; Wi-Fi Directメッシュ</string>
+    <string name="radar_host_room">ルーム作成</string>
+    <string name="radar_visible_as">「%1$s」として公開中</string>
+    <string name="radar_paused">検索一時停止中</string>
+    <string name="radar_stats">%1$d接続 · %2$d周辺</string>
+    <string name="radar_enable_nearby">近くを有効化</string>
+    <string name="radar_pause">レーダー停止</string>
+    <string name="radar_go_discoverable">公開を開始</string>
+    <string name="radar_perm_title">近距離通信の権限が必要です</string>
+    <string name="radar_perm_desc">NearChatはサーバーを使わずに近くの端末と通信するためだけにBluetoothとWi-Fi Directを使用します。</string>
+    <string name="radar_perm_cta">権限を許可</string>
+    <string name="radar_bt_wifi_off">BluetoothとWi-Fiがオフです</string>
+    <string name="radar_bt_off">Bluetoothがオフです</string>
+    <string name="radar_wifi_off">Wi-Fiがオフです</string>
+    <string name="radar_radios_hint">安定したオフライン発見と高速転送のため、BluetoothとWi-Fiの両方をオンにしてください。</string>
+    <string name="radar_bt_settings">Bluetooth設定</string>
+    <string name="radar_wifi_settings">Wi-Fi設定</string>
+    <string name="radar_connected_peers">接続済み (%1$d)</string>
+    <string name="radar_local_rooms">ローカルルーム (%1$d)</string>
+    <string name="radar_nearby_devices">近くの端末 (%1$d)</string>
+    <string name="radar_listening">近くの端末を検索中…</string>
+    <string name="radar_listening_hint">別の端末でもNearChatを開いたままにすると直接ペアリングできます。</string>
+    <string name="radar_paused_hint">上の「公開を開始」をタップして周囲のスキャンを始めます。</string>
+    <string name="radar_connected_via_p2p">P2Pで直接接続中</string>
+    <string name="radar_tap_connect">「接続」をタップして確認・チャット</string>
+    <string name="radar_hosted_by">ホスト: %1$s · コード %2$s</string>
+    <string name="action_chat">チャット</string>
+    <string name="action_connect">接続</string>
+    <string name="action_join">参加</string>
+
+    <!-- Internet Relay -->
+    <string name="internet_title">ネットリレー</string>
+    <string name="internet_subtitle">世界中どこでもE2EE暗号化チャット</string>
+    <string name="internet_e2ee_active">E2EE有効</string>
+    <string name="internet_search_joined_placeholder">参加済みのネットチャット・#IDを検索</string>
+    <string name="internet_gate_title">暗号化インターネットリレー</string>
+    <string name="internet_gate_desc">Bluetoothの範囲外でもWi-Fiやモバイル通信で世界中の誰とでもチャットできます。送信前に端末上で暗号化されます。</string>
+    <string name="internet_gate_crypto">ECDH P-256 + AES-256-GCM 保護</string>
+    <string name="internet_gate_nearby_note">Bluetooth/Wi-Fi Directの近距離P2Pチャットはサインイン不要・サーバー不要のまま使えます。</string>
+    <string name="internet_signin_cta">Googleでサインイン</string>
+    <string name="internet_signing_in">サインイン中…</string>
+    <string name="internet_chats_header">参加済みのネットチャット</string>
+    <string name="internet_empty_title">ネットチャットはまだありません</string>
+    <string name="internet_empty_desc">「+」をタップして6桁のユーザー番号で世界中の相手を追加するか、招待コードでルームに参加してください。</string>
+    <string name="internet_worldwide_tip">はい、インターネット経由で世界中の相手と完全E2EEチャットが可能です。</string>
+
+    <!-- Chat Detail & Dialogs -->
+    <string name="chat_back_cd">チャット一覧に戻る</string>
+    <string name="chat_e2ee_internet">E2EEネットリレー</string>
+    <string name="chat_e2ee_internet_room">ネットE2EEルーム %1$s</string>
+    <string name="chat_signin_to_send">送信するにはネットタブでサインイン</string>
+    <string name="chat_room_peers">ルーム %1$s · %2$d人</string>
+    <string name="chat_room_no_peers">ルーム %1$s · 近くに相手なし</string>
+    <string name="chat_connected_p2p">E2EE P2P接続中</string>
+    <string name="chat_offline_saved">オフライン · 履歴保存済み</string>
+    <string name="chat_banner_internet_signin">暗号化リレーを再開するには「ネット」タブでGoogleにサインインしてください。</string>
+    <string name="chat_banner_room_empty">現在範囲内に接続済みの相手がいません。再接続後に送信されます。</string>
+    <string name="chat_banner_peer_offline">%1$sは範囲外です。「近く」タブでペアリングして再開してください。</string>
+    <string name="chat_placeholder_internet">暗号化メッセージ…</string>
+    <string name="chat_placeholder_nearby">近くのメッセージ…</string>
+    <string name="chat_send_cd">送信</string>
+    <string name="chat_attach_photo_cd">写真を送信</string>
+    <string name="chat_attach_file_cd">ファイルを送信</string>
+    <string name="chat_menu_safety">安全番号を確認</string>
+    <string name="chat_menu_timer">消えるメッセージ</string>
+    <string name="chat_menu_delete">会話を削除</string>
+    <string name="chat_delete_title">会話を削除しますか？</string>
+    <string name="chat_delete_desc">この端末に保存されている会話履歴を削除します。</string>
+    <string name="chat_receiving_photo">写真を受信中…</string>
+    <string name="chat_not_delivered">未送信</string>
+    <string name="action_delete">削除</string>
+    <string name="action_cancel">キャンセル</string>
+    <string name="action_done">完了</string>
+    <string name="action_accept">承認</string>
+    <string name="action_decline">拒否</string>
+    <string name="action_send">送信</string>
+    <string name="action_attach_photo">写真を送信</string>
+    <string name="action_attach_file">ファイルを送信</string>
+    <string name="action_ephemeral_timer">消えるメッセージ</string>
+    <string name="action_create_room">新しいルーム</string>
+    <string name="action_start_radar">公開を開始</string>
+    <string name="action_stop_radar">レーダー停止</string>
+    <string name="action_grant_permissions">アクセスを許可</string>
+
+    <string name="ephemeral_title">消えるメッセージ</string>
+    <string name="ephemeral_subtitle">新しいメッセージが消去されるまでの時間を選択します。</string>
+    <string name="ephemeral_off_title">オフ（端末に保存）</string>
+    <string name="ephemeral_off_desc">メッセージは端末の履歴に保存されます。</string>
+    <string name="ephemeral_10s_title">10秒</string>
+    <string name="ephemeral_10s_desc">送受信から10秒後に自動削除されます。</string>
+    <string name="ephemeral_30s_title">30秒</string>
+    <string name="ephemeral_30s_desc">送受信から30秒後に自動削除されます。</string>
+    <string name="ephemeral_5m_title">5分</string>
+    <string name="ephemeral_5m_desc">送受信から5分後に自動削除されます。</string>
+    <string name="ephemeral_exit_title">切断時</string>
+    <string name="ephemeral_exit_desc">接続が切れると自動的に消去されます。</string>
+
+    <string name="pairing_incoming_title">ペアリング要求</string>
+    <string name="pairing_confirm_title">ペアリング確認</string>
+    <string name="pairing_wants_connect">%1$sがNearby P2Pでの直接接続を求めています。</string>
+    <string name="pairing_code_label">確認コード</string>
+    <string name="pairing_verify_title">接続の確認</string>
+    <string name="pairing_verify_hint">チャット前に両方の端末でこの4桁のコードが一致していることを確認してください。</string>
+    <string name="e2ee_badge_label">エンドツーエンド暗号化</string>
+
+    <string name="room_create_local_title">新しいローカルルーム</string>
+    <string name="room_create_local_desc">近くに接続中の端末からこのサーバー不要ルームに参加できます。</string>
+    <string name="room_create_inet_title">新しいE2EEネットルーム</string>
+    <string name="room_create_inet_desc">共有可能なコード付きの暗号化クラウドルームを作成します。</string>
+    <string name="room_name_label">ルーム名</string>
+    <string name="room_name_placeholder">例: キャンプ班、プロジェクト</string>
+    <string name="room_create_btn">ルーム作成</string>
+    <string name="room_join_title">ネットルームに参加</string>
+    <string name="room_join_desc">作成者から共有されたルームコードを入力してください。</string>
+    <string name="room_code_label">ルームコード</string>
+    <string name="room_join_btn">参加</string>
+
+    <string name="safety_room_title">ルームの暗号化</string>
+    <string name="safety_dm_title">安全番号を確認</string>
+    <string name="safety_room_desc">%1$s (%2$s) のメッセージはAES-256-GCMルーム鍵で暗号化されています。</string>
+    <string name="safety_dm_desc">%2$s との %1$s チャットは ECDH P-256 と AES-256-GCM で保護されています。</string>
+    <string name="safety_room_code_label">招待コード</string>
+    <string name="safety_fingerprint_label">安全フィンガープリント</string>
+    <string name="safety_compare_hint">傍受されていないことを確認するため、%1$s とこの60桁の番号を比較してください。</string>
+    <string name="safety_pending_hint">公開鍵交換の完了を待っています。</string>
+
+    <!-- Profile & Settings -->
+    <string name="profile_title">プロフィールとプライバシー</string>
+    <string name="profile_subtitle">近距離P2Pは端末内のみに留まります。ネットリレーは暗号化鍵・ニックネーム・ユーザー番号のみ同期します。</string>
+    <string name="profile_change_photo">写真を変更</string>
+    <string name="profile_remove_photo">写真を削除</string>
+    <string name="profile_nickname_label">ニックネーム</string>
+    <string name="profile_save_btn">プロフィールを保存</string>
+    <string name="profile_saved_snackbar">プロフィールを保存・同期しました</string>
+    <string name="profile_user_number_title">あなたの6桁ユーザー番号</string>
+    <string name="profile_user_number_desc">世界中の人が「+」ボタンからあなたを追加できるよう、この番号を共有してください。</string>
+    <string name="profile_notifications_title">メッセージとペアリング通知</string>
+    <string name="profile_notifications_desc">新しいメッセージと近距離ペアリング要求を通知します</string>
+    <string name="profile_dynamic_color_title">Material You ダイナミックカラー</string>
+    <string name="profile_dynamic_color_desc">壁紙に合わせてアプリの配色を調整します</string>
+    <string name="profile_account_title">ネットリレーアカウント</string>
+    <string name="profile_signed_in_as">%1$s (%2$s) としてサインイン中</string>
+    <string name="profile_signout_btn">ネットリレーからサインアウト</string>
+    <string name="profile_signed_out_msg">ネットリレーからサインアウトしました</string>
+    <string name="profile_not_signed_in_desc">未サインインです。世界中のE2EEチャットには「人を追加 (+)」または「ネット」タブからサインインしてください。</string>
+    <string name="profile_identity_title">暗号ID</string>
+    <string name="profile_clear_history_btn">ローカル履歴をすべて削除</string>
+    <string name="profile_clear_confirm_title">ローカル履歴をすべて削除しますか？</string>
+    <string name="profile_clear_confirm_desc">この端末に保存されている会話、メッセージ、キャッシュされたメディアをすべて削除します。</string>
+    <string name="profile_clear_confirm_btn">すべて削除</string>
+    <string name="profile_cleared_snackbar">ローカル履歴を削除しました</string>
+    <string name="profile_worldwide_title">世界通信 &amp; オフラインモード</string>
+    <string name="profile_worldwide_desc">近距離P2Pは周囲の相手とサーバーなしでオフライン通信します。ネットモードではWi-Fiやモバイル通信経由で世界中の相手とE2EEチャットができます。</string>
+
+    <!-- Notifications -->
+    <string name="notif_channel_messages_name">メッセージ</string>
+    <string name="notif_channel_messages_desc">新しい暗号化メッセージ受信時の通知</string>
+    <string name="notif_channel_pairing_name">近距離ペアリング</string>
+    <string name="notif_channel_pairing_desc">BluetoothおよびWi-Fi Directの接続要求通知</string>
+    <string name="notif_encrypted_subtext">エンドツーエンド暗号化</string>
+    <string name="notif_pairing_title">近距離ペアリング要求</string>
+    <string name="notif_pairing_body">%1$s が接続を希望しています · コード %2$s</string>
+    <string name="empty_chats_title">まだ会話がありません</string>
+    <string name="empty_chats_subtitle">「+」から6桁のユーザー番号で相手を追加するか、「近く」タブを開いてください。</string>
+    <string name="empty_radar_title">周辺をスキャン中…</string>
+    <string name="empty_radar_subtitle">近くの別の端末でBluetoothとWi-FiをオンにしてNearChatを開いてください。</string>
+
+    <!-- Extra UI & Accessibility -->
+    <string name="split_pane_empty">会話を選択するか「+」から暗号化チャットを開始</string>
+    <string name="ephemeral_short_saved">保存</string>
+    <string name="ephemeral_short_10s">10秒</string>
+    <string name="ephemeral_short_30s">30秒</string>
+    <string name="ephemeral_short_5m">5分</string>
+    <string name="ephemeral_short_exit">退出時</string>
+    <string name="room_local_default">ローカルルーム</string>
+    <string name="room_inet_default">暗号化ルーム</string>
+    <string name="room_inet_name_placeholder">例: 週末旅行、チーム</string>
+    <string name="room_invite_suggested">検索結果から招待</string>
+    <string name="chat_conversation_fallback">会話</string>
+    <string name="chat_options_cd">会話メニュー</string>
+    <string name="chat_e2ee_verify_cd">暗号化を確認</string>
+    <string name="chat_close_photo_cd">写真を閉じる</string>
+    <string name="chat_full_photo_cd">写真プレビュー</string>
+    <string name="chat_shared_photo_cd">共有された写真</string>
+    <string name="chat_clear_search_cd">検索をクリア</string>
+    <string name="chat_file_transferring">ファイルを転送中です。</string>
+    <string name="chat_file_missing">ファイルが端末に見つかりません。</string>
+    <string name="chat_file_open_error">ファイルを開けません。</string>
+    <string name="chat_file_no_app">このファイル形式を開けるアプリがありません。</string>
+    <string name="chat_file_open_chooser">%1$s を開く</string>
+    <string name="internet_e2ee_key_ready">E2EE鍵準備完了</string>
+    <string name="internet_public_key_id">公開鍵ID: %1$s</string>
+    <string name="internet_encrypted_fallback">エンドツーエンド暗号化</string>
+    <string name="internet_search_empty_title">一致するネットチャットがありません</string>
+    <string name="internet_search_empty_desc">検索をクリアするか、「+」から6桁のユーザー番号で追加してください。</string>
+    <string name="radar_dismiss_cd">閉じる</string>
+    <string name="radar_disconnect_cd">切断</string>
+    <string name="radar_paused_title">レーダー停止中</string>
+    <string name="profile_peer_id">端末ID: %1$s…</string>
+    <string name="profile_e2ee_key_id">E2EE鍵ID: %1$s</string>
+    <string name="profile_notif_enabled_msg">通知が有効になりました</string>
+    <string name="profile_notif_denied_msg">Androidの設定で通知権限が拒否されています</string>
+    <string name="cd_avatar_photo">アバター写真</string>
+    <string name="cd_peer_avatar">相手のアバター</string>
+    <string name="cd_group_room">グループルーム</string>
+
+    <!-- Phase 3: Monogram, Borders, Quests, Banner, Cropper -->
+    <string name="onboarding_use_monogram">モノグラムを使う</string>
+    <string name="onboarding_avatar_border_title">アバター枠</string>
+    <string name="onboarding_avatar_border_hint">プロフィールのクエストを達成してアニメーション枠を解放しましょう。</string>
+    <string name="cd_profile_banner">プロフィール背景バナー</string>
+    <string name="profile_change_banner">背景を切り抜く</string>
+    <string name="profile_remove_banner">背景を削除</string>
+    <string name="profile_view_btn">プロフィール表示</string>
+    <string name="crop_avatar_title">アバター画像を切り抜く</string>
+    <string name="crop_banner_title">プロフィール背景を切り抜く</string>
+    <string name="crop_reset_btn">リセット</string>
+    <string name="crop_gesture_hint">ピンチで拡大・縮小、ドラッグで位置を調整</string>
+    <string name="crop_load_error">選択した画像を読み込めません</string>
+    <string name="crop_zoom_label">拡大率</string>
+    <string name="crop_apply_btn">適用する</string>
+
+    <string name="borders_section_title">アバター枠</string>
+    <string name="borders_section_desc">クエスト達成で輝くフレームを解放できます。VIP枠は自動で解放されます。</string>
+    <string name="quests_section_title">解放クエスト</string>
+    <string name="quest_unlocked_chip">解放済み · %1$s</string>
+    <string name="quest_unlocked_banner">クエスト達成！枠を解放: %1$s</string>
+    <string name="border_classic_name">クラシック</string>
+    <string name="border_classic_hint">全員に標準で解放されている枠</string>
+    <string name="border_emerald_name">エメラルドパルス</string>
+    <string name="border_emerald_hint">音声メモを1件送信して解放</string>
+    <string name="border_cyber_gold_name">サイバーゴールド</string>
+    <string name="border_cyber_gold_hint">カスタムスタンプを1個作成して解放</string>
+    <string name="border_aurora_name">オーロラメッシュ</string>
+    <string name="border_aurora_hint">ドキュメントファイルを1件送信して解放</string>
+    <string name="border_crystal_name">クリスタルヘイロー</string>
+    <string name="border_crystal_hint">暗号化メッセージ送信またはルーム参加（合計10）で解放</string>
+    <string name="border_diamond_name">ダイヤモンドプリズム</string>
+    <string name="border_diamond_hint">eyediamond89@gmail.com 専用の輝くダイヤモンド枠</string>
+    <string name="quest_voice_title">初めての音声メモ</string>
+    <string name="quest_voice_desc">マイクボタン長押しで音声メモを1件送信する</string>
+    <string name="quest_sticker_title">スタンプクリエイター</string>
+    <string name="quest_sticker_desc">チャット内でカスタム写真スタンプを1個作って送信する</string>
+    <string name="quest_document_title">ドキュメント送信</string>
+    <string name="quest_document_desc">添付からドキュメントファイルを1件共有する</string>
+    <string name="quest_encrypted_title">暗号マスター</string>
+    <string name="quest_encrypted_desc">暗号化メッセージ送信またはルーム参加（10ポイント）</string>
+
+    <!-- Voice Notes, Read Checks, Stickers & Docs -->
+    <string name="chat_tap_open_doc">タップして開く</string>
+    <string name="voice_mic_cd">長押しで音声録音</string>
+    <string name="voice_play_cd">音声メモを再生</string>
+    <string name="voice_pause_cd">音声メモを一時停止</string>
+    <string name="voice_note_label">音声メモ</string>
+    <string name="voice_hold_hint">マイクボタンを長押しして話し、離すと送信します</string>
+    <string name="voice_permission_denied">音声メモの録音にはマイク権限が必要です</string>
+    <string name="voice_record_error">この端末で音声録音を開始できません</string>
+    <string name="voice_slide_cancel_hint">左へスライドでキャンセル</string>
+    <string name="status_sending_cd">送信中</string>
+    <string name="status_sent_cd">送信済み</string>
+    <string name="status_delivered_cd">配信済み</string>
+    <string name="status_read_cd">既読</string>
+
+    <string name="stickers_drawer_title">スタンプ</string>
+    <string name="stickers_create_btn">スタンプ作成</string>
+    <string name="cd_custom_sticker">カスタムスタンプ</string>
+    <string name="sticker_maker_title">チャット内スタンプメーカー</string>
+    <string name="sticker_maker_subtitle">写真を選んで切り抜き、ラベルを付けてそのまま送信できます。</string>
+    <string name="sticker_pick_photo">写真を選ぶ</string>
+    <string name="sticker_shape_circle">丸型</string>
+    <string name="sticker_shape_rounded">角丸</string>
+    <string name="sticker_change_photo">写真を変更</string>
+    <string name="sticker_label_input">スタンプ文字（任意）</string>
+    <string name="sticker_label_hint">例: いいね！, OK</string>
+    <string name="sticker_save_send_btn">保存して送信</string>
+    <string name="sticker_wave_hi">やあ！</string>
+    <string name="sticker_lock_shield">E2EE安全</string>
+    <string name="sticker_gg_spark">GG</string>
+    <string name="sticker_heart_pulse">ハート</string>
+    <string name="sticker_coffee_chill">リラックス</string>
+    <string name="sticker_rocket_go">ロケット</string>
+    <string name="sticker_thumbs_mint">スター</string>
+    <string name="sticker_diamond_wow">ダイヤ</string>
+
+    <!-- Typing Email Verification & Credits -->
+    <string name="email_verified_badge">メール認証済み</string>
+    <string name="email_unverified_badge">メール未認証</string>
+    <string name="email_verify_send_btn">認証リンクを送信</string>
+    <string name="email_verify_check_btn">状態を確認</string>
+    <string name="email_verify_sent_msg">認証メールを送信しました。受信箱のリンクを開いてから「状態を確認」を押してください。</string>
+    <string name="email_verify_confirmed_msg">メールアドレスが認証されました！</string>
+    <string name="email_verify_pending_msg">まだ認証されていません。受信箱をご確認ください。</string>
+    <string name="email_check_title">メール検索セキュリティ確認</string>
+    <string name="email_check_desc">メール入力検索を実行するには下の4文字の確認コードを入力してください。</string>
+    <string name="email_check_code_label">コード</string>
+    <string name="email_check_invalid_format">有効なメールアドレスを入力してください。</string>
+    <string name="email_check_wrong_code">確認コードが一致しません。表示された4文字を入力してください。</string>
+
+    <string name="profile_credits_title">開発者クレジット</string>
+    <string name="profile_credits_body">Created and invented by EZRA vibe coder</string>
+</resources>

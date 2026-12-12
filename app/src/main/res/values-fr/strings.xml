@@ -1,0 +1,384 @@
+<resources>
+    <string name="app_name">NearChat</string>
+    <string name="tagline_serverless">Messagerie P2P hors ligne</string>
+
+    <!-- Navigation -->
+    <string name="nav_chats">Chats</string>
+    <string name="nav_radar">À proximité</string>
+    <string name="nav_internet">Internet</string>
+    <string name="nav_profile">Profil</string>
+
+    <!-- Startup Language Selection -->
+    <string name="lang_picker_badge">7 Langues Disponibles</string>
+    <string name="lang_picker_title">Choisissez votre langue</string>
+    <string name="lang_picker_subtitle">Sélectionnez la langue utilisée dans NearChat. Vous pouvez en changer à tout moment dans Profil.</string>
+    <string name="lang_picker_continue">Continuer</string>
+    <string name="lang_dialog_title">Choisir la langue</string>
+    <string name="lang_current_label">Langue de l\'app</string>
+    <string name="lang_change_hint">Appuyez pour basculer entre les 7 langues</string>
+
+    <!-- Onboarding -->
+    <string name="onboarding_badge">P2P sans serveur &amp; E2EE mondial</string>
+    <string name="onboarding_title">Bienvenue sur NearChat</string>
+    <string name="onboarding_subtitle">Discutez à proximité via Bluetooth &amp; Wi-Fi Direct sans serveur, ou écrivez dans le monde entier via le relais Internet chiffré.</string>
+    <string name="onboarding_choose_photo">Choisir une photo</string>
+    <string name="onboarding_use_emoji">Utiliser un emoji</string>
+    <string name="onboarding_nickname_label">Votre pseudo</string>
+    <string name="onboarding_nickname_hint">Comment les autres vous voient</string>
+    <string name="onboarding_avatar_badge">Badge d\'avatar</string>
+    <string name="onboarding_accent_color">Couleur d\'accent</string>
+    <string name="onboarding_continue">Continuer vers NearChat</string>
+    <string name="onboarding_default_name">Ami NearChat</string>
+
+    <!-- Chats List & Joined Search -->
+    <string name="chats_subtitle">P2P Proche &amp; Internet E2EE</string>
+    <string name="chats_connected_count">%1$d connecté(s)</string>
+    <string name="chats_radar_active">Radar actif</string>
+    <string name="chats_offline_radar">Hors ligne · Appuyez À proximité</string>
+    <string name="chats_search_placeholder">Rechercher personnes ou salons rejoints, ou #ID</string>
+    <string name="filter_all">Tout</string>
+    <string name="filter_people">Personnes</string>
+    <string name="filter_rooms">Salons</string>
+    <string name="filter_nearby">À proximité</string>
+    <string name="filter_internet">Internet</string>
+    <string name="chats_empty_title">Aucune conversation</string>
+    <string name="chats_empty_subtitle">Appuyez sur + ci-dessous pour ajouter quelqu\'un dans le monde par Numéro d\'utilisateur à 6 chiffres, ou ouvrez À proximité hors ligne.</string>
+    <string name="chats_empty_filtered_title">Aucun chat enregistré trouvé</string>
+    <string name="chats_empty_filtered_subtitle">Cette recherche filtre les personnes et salons déjà rejoints. Appuyez sur + pour ajouter une nouvelle personne.</string>
+    <string name="chats_empty_add_person">Ajouter une personne</string>
+    <string name="chats_empty_find_nearby">Chercher à proximité</string>
+    <string name="chats_tap_to_start">Appuyez pour discuter</string>
+    <string name="chats_badge_net">Net</string>
+    <string name="chats_badge_p2p">P2P</string>
+    <string name="fab_quick_actions_cd">Actions rapides et ajout</string>
+
+    <!-- Bottom '+' Quick Actions & Add Person -->
+    <string name="sheet_quick_actions_title">Démarrer une discussion</string>
+    <string name="sheet_quick_actions_subtitle">Ajoutez des contacts dans le monde entier ou créez un salon chiffré</string>
+    <string name="action_add_person">Ajouter une personne</string>
+    <string name="action_add_person_desc">Chercher par Numéro d\'utilisateur à 6 chiffres, e-mail ou pseudo</string>
+    <string name="action_find_nearby">Chercher à proximité</string>
+    <string name="action_find_nearby_desc">Scanner les appareils Bluetooth &amp; Wi-Fi Direct hors ligne</string>
+    <string name="action_new_local_room">Nouveau salon local</string>
+    <string name="action_new_local_room_desc">Discussion de groupe hors ligne pour appareils proches</string>
+    <string name="action_new_internet_room">Nouveau salon E2EE Internet</string>
+    <string name="action_new_internet_room_desc">Salon mondial chiffré avec code d\'invitation</string>
+    <string name="action_join_room_code">Rejoindre par code</string>
+    <string name="action_join_room_code_desc">Saisissez un code pour rejoindre un salon E2EE mondial</string>
+
+    <string name="add_person_title">Ajouter une personne</string>
+    <string name="add_person_subtitle">Recherchez dans le monde par Numéro d\'utilisateur à 6 chiffres, e-mail ou pseudo.</string>
+    <string name="add_person_your_id">Votre Numéro d\'utilisateur</string>
+    <string name="action_copy">Copier</string>
+    <string name="copied_user_number">Numéro d\'utilisateur copié</string>
+    <string name="add_person_input_label">Numéro d\'utilisateur, e-mail ou pseudo</string>
+    <string name="add_person_input_placeholder">ex. 482910 ou nom</string>
+    <string name="add_person_find_btn">Chercher</string>
+    <string name="add_person_results_header">Personnes trouvées</string>
+    <string name="add_person_no_results">Aucun utilisateur trouvé. Vérifiez le Numéro à 6 chiffres ou le pseudo.</string>
+    <string name="add_person_signin_required">Connectez-vous avec Google pour chercher et ajouter des personnes partout dans le monde via le relais Internet chiffré.</string>
+    <string name="add_person_chat_btn">Discuter</string>
+
+    <!-- Nearby Radar -->
+    <string name="radar_title">Radar Proche</string>
+    <string name="radar_subtitle">Réseau Bluetooth &amp; Wi-Fi Direct</string>
+    <string name="radar_host_room">Créer salon</string>
+    <string name="radar_visible_as">Visible sous « %1$s »</string>
+    <string name="radar_paused">Découverte en pause</string>
+    <string name="radar_stats">%1$d connecté(s) · %2$d à proximité</string>
+    <string name="radar_enable_nearby">Activer Proximité</string>
+    <string name="radar_pause">Mettre en pause</string>
+    <string name="radar_go_discoverable">Rendre visible</string>
+    <string name="radar_perm_title">Autorisation requise</string>
+    <string name="radar_perm_desc">NearChat utilise Bluetooth et Wi-Fi Direct uniquement pour détecter et contacter les appareils proches sans serveur.</string>
+    <string name="radar_perm_cta">Autoriser l\'accès</string>
+    <string name="radar_bt_wifi_off">Bluetooth et Wi-Fi désactivés</string>
+    <string name="radar_bt_off">Bluetooth désactivé</string>
+    <string name="radar_wifi_off">Wi-Fi désactivé</string>
+    <string name="radar_radios_hint">Activez Bluetooth et Wi-Fi pour une détection fiable sans serveur et des transferts rapides.</string>
+    <string name="radar_bt_settings">Paramètres Bluetooth</string>
+    <string name="radar_wifi_settings">Paramètres Wi-Fi</string>
+    <string name="radar_connected_peers">Pairs connectés (%1$d)</string>
+    <string name="radar_local_rooms">Salons locaux (%1$d)</string>
+    <string name="radar_nearby_devices">Appareils proches (%1$d)</string>
+    <string name="radar_listening">Recherche d\'appareils proches…</string>
+    <string name="radar_listening_hint">Laissez NearChat ouvert sur un autre appareil proche pour vous connecter directement.</string>
+    <string name="radar_paused_hint">Appuyez sur Rendre visible ci-dessus pour vous annoncer et scanner.</string>
+    <string name="radar_connected_via_p2p">Connecté directement en P2P</string>
+    <string name="radar_tap_connect">Appuyez sur Connecter pour vérifier et discuter</string>
+    <string name="radar_hosted_by">Hébergé par %1$s · Code %2$s</string>
+    <string name="action_chat">Chat</string>
+    <string name="action_connect">Connecter</string>
+    <string name="action_join">Rejoindre</string>
+
+    <!-- Internet Relay -->
+    <string name="internet_title">Relais Internet</string>
+    <string name="internet_subtitle">Chat mondial chiffré de bout en bout</string>
+    <string name="internet_e2ee_active">E2EE Actif</string>
+    <string name="internet_search_joined_placeholder">Rechercher des chats Internet rejoints ou #ID</string>
+    <string name="internet_gate_title">Relais Internet Chiffré</string>
+    <string name="internet_gate_desc">Discutez partout dans le monde en Wi-Fi ou données mobiles hors de portée Bluetooth. Chaque message est chiffré sur votre appareil.</string>
+    <string name="internet_gate_crypto">ECDH P-256 + AES-256-GCM matériel</string>
+    <string name="internet_gate_nearby_note">Les discussions proches Bluetooth/Wi-Fi Direct restent sans serveur et sans connexion.</string>
+    <string name="internet_signin_cta">Se connecter avec Google</string>
+    <string name="internet_signing_in">Connexion…</string>
+    <string name="internet_chats_header">CHATS INTERNET REJOINTS</string>
+    <string name="internet_empty_title">Aucun chat Internet</string>
+    <string name="internet_empty_desc">Appuyez sur + pour ajouter quelqu\'un dans le monde par Numéro d\'utilisateur à 6 chiffres ou rejoindre un salon avec un code.</string>
+    <string name="internet_worldwide_tip">Oui : vous pouvez discuter partout dans le monde sur Internet avec E2EE complet.</string>
+
+    <!-- Chat Detail & Dialogs -->
+    <string name="chat_back_cd">Retour aux discussions</string>
+    <string name="chat_e2ee_internet">Relais Internet E2EE</string>
+    <string name="chat_e2ee_internet_room">Salon Internet E2EE %1$s</string>
+    <string name="chat_signin_to_send">Connectez-vous dans l\'onglet Internet pour envoyer</string>
+    <string name="chat_room_peers">Salon %1$s · %2$d pairs</string>
+    <string name="chat_room_no_peers">Salon %1$s · Aucun pair proche</string>
+    <string name="chat_connected_p2p">Connecté en E2EE P2P</string>
+    <string name="chat_offline_saved">Hors ligne · Historique enregistré</string>
+    <string name="chat_banner_internet_signin">Connectez-vous avec Google dans l\'onglet Internet pour reprendre le relais chiffré.</string>
+    <string name="chat_banner_room_empty">Aucun pair connecté à portée. Les messages attendent la reconnexion.</string>
+    <string name="chat_banner_peer_offline">%1$s est hors de portée. Associez-vous dans À proximité pour reprendre le direct.</string>
+    <string name="chat_placeholder_internet">Message chiffré…</string>
+    <string name="chat_placeholder_nearby">Message à proximité…</string>
+    <string name="chat_send_cd">Envoyer le message</string>
+    <string name="chat_attach_photo_cd">Envoyer une photo</string>
+    <string name="chat_attach_file_cd">Envoyer un fichier</string>
+    <string name="chat_menu_safety">Vérifier le numéro de sécurité</string>
+    <string name="chat_menu_timer">Messages éphémères</string>
+    <string name="chat_menu_delete">Supprimer la conversation</string>
+    <string name="chat_delete_title">Supprimer la conversation ?</string>
+    <string name="chat_delete_desc">Supprime l\'historique local enregistré pour cette conversation sur cet appareil.</string>
+    <string name="chat_receiving_photo">Réception de la photo…</string>
+    <string name="chat_not_delivered">Non envoyé</string>
+    <string name="action_delete">Supprimer</string>
+    <string name="action_cancel">Annuler</string>
+    <string name="action_done">Terminé</string>
+    <string name="action_accept">Accepter</string>
+    <string name="action_decline">Refuser</string>
+    <string name="action_send">Envoyer</string>
+    <string name="action_attach_photo">Envoyer photo</string>
+    <string name="action_attach_file">Envoyer fichier</string>
+    <string name="action_ephemeral_timer">Messages éphémères</string>
+    <string name="action_create_room">Nouveau salon</string>
+    <string name="action_start_radar">Rendre visible</string>
+    <string name="action_stop_radar">Mettre en pause</string>
+    <string name="action_grant_permissions">Autoriser l\'accès</string>
+
+    <string name="ephemeral_title">Messages éphémères</string>
+    <string name="ephemeral_subtitle">Choisissez combien de temps les nouveaux messages restent visibles avant de disparaître.</string>
+    <string name="ephemeral_off_title">Désactivé (Enregistré localement)</string>
+    <string name="ephemeral_off_desc">Les messages restent dans l\'historique de votre appareil.</string>
+    <string name="ephemeral_10s_title">10 secondes</string>
+    <string name="ephemeral_10s_desc">Suppression automatique 10 secondes après l\'envoi ou la réception.</string>
+    <string name="ephemeral_30s_title">30 secondes</string>
+    <string name="ephemeral_30s_desc">Suppression automatique 30 secondes après l\'envoi ou la réception.</string>
+    <string name="ephemeral_5m_title">5 minutes</string>
+    <string name="ephemeral_5m_desc">Suppression automatique 5 minutes après l\'envoi ou la réception.</string>
+    <string name="ephemeral_exit_title">À la déconnexion</string>
+    <string name="ephemeral_exit_desc">S\'efface automatiquement à la fermeture du lien.</string>
+
+    <string name="pairing_incoming_title">Demande d\'association entrante</string>
+    <string name="pairing_confirm_title">Confirmer l\'association</string>
+    <string name="pairing_wants_connect">%1$s souhaite se connecter directement en Nearby P2P.</string>
+    <string name="pairing_code_label">CODE DE VÉRIFICATION</string>
+    <string name="pairing_verify_title">Vérifier la connexion</string>
+    <string name="pairing_verify_hint">Confirmez que ce code à 4 chiffres correspond sur les deux appareils avant de discuter.</string>
+    <string name="e2ee_badge_label">Chiffré de bout en bout</string>
+
+    <string name="room_create_local_title">Nouveau salon local</string>
+    <string name="room_create_local_desc">Toute personne connectée à proximité peut découvrir et rejoindre ce salon sans serveur.</string>
+    <string name="room_create_inet_title">Nouveau salon E2EE Internet</string>
+    <string name="room_create_inet_desc">Crée un salon cloud chiffré avec un code de partage.</string>
+    <string name="room_name_label">Nom du salon</string>
+    <string name="room_name_placeholder">ex. Randonnée, Équipe projet</string>
+    <string name="room_create_btn">Créer le salon</string>
+    <string name="room_join_title">Rejoindre un salon Internet</string>
+    <string name="room_join_desc">Saisissez le code partagé par le créateur du salon.</string>
+    <string name="room_code_label">Code du salon</string>
+    <string name="room_join_btn">Rejoindre</string>
+
+    <string name="safety_room_title">Chiffrement du salon</string>
+    <string name="safety_dm_title">Vérifier le numéro de sécurité</string>
+    <string name="safety_room_desc">Les messages dans %1$s (%2$s) sont chiffrés de bout en bout avec une clé AES-256-GCM.</string>
+    <string name="safety_dm_desc">Votre discussion %1$s avec %2$s est chiffrée de bout en bout avec ECDH P-256 et AES-256-GCM.</string>
+    <string name="safety_room_code_label">CODE D\'INVITATION</string>
+    <string name="safety_fingerprint_label">EMPREINTE DE SÉCURITÉ</string>
+    <string name="safety_compare_hint">Comparez ce numéro à 60 chiffres avec %1$s pour vérifier l\'absence d\'interception.</string>
+    <string name="safety_pending_hint">En attente de l\'échange de clé publique.</string>
+
+    <!-- Profile & Settings -->
+    <string name="profile_title">Profil &amp; Confidentialité</string>
+    <string name="profile_subtitle">Le P2P proche reste local. Le relais Internet ne synchronise que les clés chiffrées, votre pseudo et votre Numéro d\'utilisateur.</string>
+    <string name="profile_change_photo">Changer la photo</string>
+    <string name="profile_remove_photo">Retirer la photo</string>
+    <string name="profile_nickname_label">Pseudo</string>
+    <string name="profile_save_btn">Enregistrer le profil</string>
+    <string name="profile_saved_snackbar">Profil enregistré et synchronisé</string>
+    <string name="profile_user_number_title">Votre Numéro d\'utilisateur à 6 chiffres</string>
+    <string name="profile_user_number_desc">Partagez ce numéro pour que n\'importe qui dans le monde puisse vous ajouter via +.</string>
+    <string name="profile_notifications_title">Alertes messages &amp; association</string>
+    <string name="profile_notifications_desc">Afficher les notifications pour les nouveaux messages et demandes proches</string>
+    <string name="profile_dynamic_color_title">Couleur dynamique Material You</string>
+    <string name="profile_dynamic_color_desc">Adapter les couleurs de l\'app à votre fond d\'écran Android</string>
+    <string name="profile_account_title">Compte Relais Internet</string>
+    <string name="profile_signed_in_as">Connecté en tant que %1$s (%2$s)</string>
+    <string name="profile_signout_btn">Se déconnecter du Relais Internet</string>
+    <string name="profile_signed_out_msg">Déconnecté du Relais Internet</string>
+    <string name="profile_not_signed_in_desc">Non connecté. Utilisez Ajouter (+) ou l\'onglet Internet pour vous connecter avec Google.</string>
+    <string name="profile_identity_title">Identité cryptographique</string>
+    <string name="profile_clear_history_btn">Effacer tout l\'historique local</string>
+    <string name="profile_clear_confirm_title">Effacer tout l\'historique local ?</string>
+    <string name="profile_clear_confirm_desc">Supprime toutes les conversations enregistrées, les messages et les médias en cache sur cet appareil.</string>
+    <string name="profile_clear_confirm_btn">Tout effacer</string>
+    <string name="profile_cleared_snackbar">Historique local effacé</string>
+    <string name="profile_worldwide_title">Modes Mondial &amp; Hors ligne</string>
+    <string name="profile_worldwide_desc">Nearby P2P fonctionne hors ligne à proximité sans serveur. Le mode Internet permet de discuter dans le monde entier en Wi-Fi ou données mobiles avec chiffrement de bout en bout.</string>
+
+    <!-- Notifications -->
+    <string name="notif_channel_messages_name">Messages</string>
+    <string name="notif_channel_messages_desc">Notifications pour les nouveaux messages chiffrés reçus</string>
+    <string name="notif_channel_pairing_name">Association à proximité</string>
+    <string name="notif_channel_pairing_desc">Alertes pour les demandes de connexion Bluetooth et Wi-Fi Direct</string>
+    <string name="notif_encrypted_subtext">Chiffré de bout en bout</string>
+    <string name="notif_pairing_title">Demande d\'association proche</string>
+    <string name="notif_pairing_body">%1$s souhaite s\'associer · Code %2$s</string>
+    <string name="empty_chats_title">Aucune conversation</string>
+    <string name="empty_chats_subtitle">Appuyez sur + pour ajouter quelqu\'un via son Numéro à 6 chiffres ou ouvrez À proximité.</string>
+    <string name="empty_radar_title">Recherche à proximité…</string>
+    <string name="empty_radar_subtitle">Assurez-vous que NearChat est ouvert sur un autre appareil proche avec Bluetooth et Wi-Fi activés.</string>
+
+    <!-- Extra UI & Accessibility -->
+    <string name="split_pane_empty">Sélectionnez une discussion ou appuyez sur + pour démarrer un chat chiffré</string>
+    <string name="ephemeral_short_saved">Enregistré</string>
+    <string name="ephemeral_short_10s">10 s</string>
+    <string name="ephemeral_short_30s">30 s</string>
+    <string name="ephemeral_short_5m">5 min</string>
+    <string name="ephemeral_short_exit">À la sortie</string>
+    <string name="room_local_default">Salon Local</string>
+    <string name="room_inet_default">Salon Chiffré</string>
+    <string name="room_inet_name_placeholder">ex. Voyage, Projet</string>
+    <string name="room_invite_suggested">Inviter depuis la recherche</string>
+    <string name="chat_conversation_fallback">Conversation</string>
+    <string name="chat_options_cd">Options de conversation</string>
+    <string name="chat_e2ee_verify_cd">Vérifier le chiffrement</string>
+    <string name="chat_close_photo_cd">Fermer la photo</string>
+    <string name="chat_full_photo_cd">Aperçu photo complet</string>
+    <string name="chat_shared_photo_cd">Photo partagée</string>
+    <string name="chat_clear_search_cd">Effacer la recherche</string>
+    <string name="chat_file_transferring">Transfert du fichier en cours.</string>
+    <string name="chat_file_missing">Le fichier n\'est plus disponible sur l\'appareil.</string>
+    <string name="chat_file_open_error">Impossible d\'ouvrir le fichier.</string>
+    <string name="chat_file_no_app">Aucune application installée ne peut ouvrir ce type de fichier.</string>
+    <string name="chat_file_open_chooser">Ouvrir %1$s</string>
+    <string name="internet_e2ee_key_ready">Clé E2EE prête</string>
+    <string name="internet_public_key_id">ID de votre clé publique : %1$s</string>
+    <string name="internet_encrypted_fallback">Chiffré de bout en bout</string>
+    <string name="internet_search_empty_title">Aucun chat Internet correspondant</string>
+    <string name="internet_search_empty_desc">Effacez le filtre ou appuyez sur + pour ajouter quelqu\'un via son Numéro à 6 chiffres.</string>
+    <string name="radar_dismiss_cd">Fermer</string>
+    <string name="radar_disconnect_cd">Déconnecter le pair</string>
+    <string name="radar_paused_title">Radar en pause</string>
+    <string name="profile_peer_id">ID du pair : %1$s…</string>
+    <string name="profile_e2ee_key_id">ID clé E2EE : %1$s</string>
+    <string name="profile_notif_enabled_msg">Notifications activées</string>
+    <string name="profile_notif_denied_msg">Autorisation des notifications refusée dans Android</string>
+    <string name="cd_avatar_photo">Photo d\'avatar</string>
+    <string name="cd_peer_avatar">Avatar du contact</string>
+    <string name="cd_group_room">Salon de groupe</string>
+
+    <!-- Phase 3: Monogram, Borders, Quests, Banner, Cropper -->
+    <string name="onboarding_use_monogram">Utiliser Monogramme</string>
+    <string name="onboarding_avatar_border_title">Bordure d\'Avatar</string>
+    <string name="onboarding_avatar_border_hint">Débloquez plus de bordures animées en terminant des Quêtes dans Profil.</string>
+    <string name="cd_profile_banner">Arrière-plan du profil</string>
+    <string name="profile_change_banner">Recadrer Fond</string>
+    <string name="profile_remove_banner">Retirer Fond</string>
+    <string name="profile_view_btn">Voir Profil</string>
+    <string name="crop_avatar_title">Recadrer la Photo d\'Avatar</string>
+    <string name="crop_banner_title">Recadrer l\'Arrière-plan</string>
+    <string name="crop_reset_btn">Réinitialiser</string>
+    <string name="crop_gesture_hint">Pincez pour zoomer ou glissez pour cadrer votre photo</string>
+    <string name="crop_load_error">Impossible de charger l\'image sélectionnée</string>
+    <string name="crop_zoom_label">Zoom</string>
+    <string name="crop_apply_btn">Appliquer</string>
+
+    <string name="borders_section_title">Bordures d\'Avatar</string>
+    <string name="borders_section_desc">Complétez des quêtes pour débloquer des cadres lumineux. Les bordures VIP sont automatiques.</string>
+    <string name="quests_section_title">Quêtes de Déblocage</string>
+    <string name="quest_unlocked_chip">Débloqué · %1$s</string>
+    <string name="quest_unlocked_banner">Quête terminée ! Bordure débloquée : %1$s</string>
+    <string name="border_classic_name">Classique</string>
+    <string name="border_classic_hint">Anneau par défaut pour tout le monde</string>
+    <string name="border_emerald_name">Pouls Émeraude</string>
+    <string name="border_emerald_hint">Envoyez 1 note vocale pour débloquer</string>
+    <string name="border_cyber_gold_name">Or Cyber</string>
+    <string name="border_cyber_gold_hint">Créez 1 sticker personnalisé pour débloquer</string>
+    <string name="border_aurora_name">Voile Aurore</string>
+    <string name="border_aurora_hint">Envoyez 1 document pour débloquer</string>
+    <string name="border_crystal_name">Halo Cristal</string>
+    <string name="border_crystal_hint">Envoyez 10 messages chiffrés ou rejoignez des salons</string>
+    <string name="border_diamond_name">Prisme Diamant</string>
+    <string name="border_diamond_hint">Bordure Diamant animée exclusive pour eyediamond89@gmail.com</string>
+    <string name="quest_voice_title">Première Note Vocale</string>
+    <string name="quest_voice_desc">Maintenez le micro pour envoyer 1 note vocale</string>
+    <string name="quest_sticker_title">Créateur de Stickers</string>
+    <string name="quest_sticker_desc">Créez et envoyez 1 sticker photo personnalisé dans un chat</string>
+    <string name="quest_document_title">Messager de Documents</string>
+    <string name="quest_document_desc">Partagez 1 fichier ou document en pièce jointe</string>
+    <string name="quest_encrypted_title">Vétéran du Chiffrement</string>
+    <string name="quest_encrypted_desc">Envoyez des messages chiffrés ou rejoignez des salons (10 pts)</string>
+
+    <!-- Voice Notes, Read Checks, Stickers & Docs -->
+    <string name="chat_tap_open_doc">Appuyer pour ouvrir</string>
+    <string name="voice_mic_cd">Maintenir pour enregistrer</string>
+    <string name="voice_play_cd">Lire la note vocale</string>
+    <string name="voice_pause_cd">Mettre en pause</string>
+    <string name="voice_note_label">Note vocale</string>
+    <string name="voice_hold_hint">Maintenez le bouton micro en parlant, relâchez pour envoyer</string>
+    <string name="voice_permission_denied">L\'autorisation micro est requise pour les notes vocales</string>
+    <string name="voice_record_error">Impossible de démarrer l\'enregistrement audio</string>
+    <string name="voice_slide_cancel_hint">Glisser à gauche pour annuler</string>
+    <string name="status_sending_cd">Envoi</string>
+    <string name="status_sent_cd">Envoyé</string>
+    <string name="status_delivered_cd">Distribué</string>
+    <string name="status_read_cd">Lu</string>
+
+    <string name="stickers_drawer_title">Stickers</string>
+    <string name="stickers_create_btn">Créer Sticker</string>
+    <string name="cd_custom_sticker">Sticker personnalisé</string>
+    <string name="sticker_maker_title">Créateur de Stickers</string>
+    <string name="sticker_maker_subtitle">Choisissez une photo, cadrez la découpe, ajoutez un texte et envoyez.</string>
+    <string name="sticker_pick_photo">Choisir Photo</string>
+    <string name="sticker_shape_circle">Cercle</string>
+    <string name="sticker_shape_rounded">Arrondi</string>
+    <string name="sticker_change_photo">Changer Photo</string>
+    <string name="sticker_label_input">Légende du sticker (optionnel)</string>
+    <string name="sticker_label_hint">ex. TOP !, RE</string>
+    <string name="sticker_save_send_btn">Enregistrer &amp; Envoyer</string>
+    <string name="sticker_wave_hi">Coucou</string>
+    <string name="sticker_lock_shield">Sûr E2EE</string>
+    <string name="sticker_gg_spark">GG Éclair</string>
+    <string name="sticker_heart_pulse">Amour</string>
+    <string name="sticker_coffee_chill">Détente</string>
+    <string name="sticker_rocket_go">Fusée</string>
+    <string name="sticker_thumbs_mint">Étoile</string>
+    <string name="sticker_diamond_wow">Diamant</string>
+
+    <!-- Typing Email Verification & Credits -->
+    <string name="email_verified_badge">E-mail Vérifié</string>
+    <string name="email_unverified_badge">E-mail Non Vérifié</string>
+    <string name="email_verify_send_btn">Envoyer Lien de Vérification</string>
+    <string name="email_verify_check_btn">Vérifier Statut</string>
+    <string name="email_verify_sent_msg">E-mail envoyé. Ouvrez le lien reçu puis appuyez sur Vérifier Statut.</string>
+    <string name="email_verify_confirmed_msg">Votre e-mail est vérifié !</string>
+    <string name="email_verify_pending_msg">Pas encore vérifié. Vérifiez d\'abord votre boîte de réception.</string>
+    <string name="email_check_title">Vérification de Sécurité E-mail</string>
+    <string name="email_check_desc">Saisissez le code à 4 caractères ci-dessous pour la recherche par e-mail.</string>
+    <string name="email_check_code_label">Code</string>
+    <string name="email_check_invalid_format">Veuillez saisir une adresse e-mail valide.</string>
+    <string name="email_check_wrong_code">Code de sécurité incorrect. Saisissez les 4 caractères affichés.</string>
+
+    <string name="profile_credits_title">Crédits du Développeur</string>
+    <string name="profile_credits_body">Created and invented by EZRA vibe coder</string>
+</resources>

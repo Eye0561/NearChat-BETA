@@ -1,0 +1,461 @@
+<resources>
+    <string name="app_name">NearChat</string>
+    <string name="tagline_serverless">Offline peer-to-peer messaging</string>
+
+    <!-- Navigation -->
+    <string name="nav_chats">Chats</string>
+    <string name="nav_radar">Nearby</string>
+    <string name="nav_internet">Internet</string>
+    <string name="nav_profile">Profile</string>
+
+    <!-- Startup Language Selection -->
+    <string name="lang_picker_badge">7 Languages Available</string>
+    <string name="lang_picker_title">Choose Your Language</string>
+    <string name="lang_picker_subtitle">Pick the language you want to use in NearChat. You can switch anytime in Profile.</string>
+    <string name="lang_picker_continue">Continue</string>
+    <string name="lang_dialog_title">Select Language</string>
+    <string name="lang_current_label">App Language</string>
+    <string name="lang_change_hint">Tap to switch between 7 supported languages</string>
+
+    <!-- Onboarding -->
+    <string name="onboarding_badge">Zero-Server P2P &amp; Global E2EE</string>
+    <string name="onboarding_title">Welcome to NearChat</string>
+    <string name="onboarding_subtitle">Chat nearby via Bluetooth &amp; Wi-Fi Direct with no server, or message anyone worldwide over encrypted Internet Relay.</string>
+    <string name="onboarding_choose_photo">Choose Photo</string>
+    <string name="onboarding_use_emoji">Use Emoji</string>
+    <string name="onboarding_nickname_label">Your nickname</string>
+    <string name="onboarding_nickname_hint">How people see you</string>
+    <string name="onboarding_avatar_badge">Avatar Badge</string>
+    <string name="onboarding_accent_color">Accent Color</string>
+    <string name="onboarding_continue">Continue to NearChat</string>
+    <string name="onboarding_default_name">Nearby Friend</string>
+
+    <!-- Chats List & Joined Search -->
+    <string name="chats_subtitle">Nearby P2P &amp; E2EE Internet</string>
+    <string name="chats_connected_count">%1$d connected</string>
+    <string name="chats_radar_active">Radar active</string>
+    <string name="chats_offline_radar">Offline · Tap Radar</string>
+    <string name="chats_search_placeholder">Search joined people, rooms, or #ID</string>
+    <string name="filter_all">All</string>
+    <string name="filter_people">People</string>
+    <string name="filter_rooms">Rooms</string>
+    <string name="filter_nearby">Nearby</string>
+    <string name="filter_internet">Internet</string>
+    <string name="chats_empty_title">No conversations yet</string>
+    <string name="chats_empty_subtitle">Tap + below to add someone worldwide by 6-digit User Number, or open Nearby to connect offline.</string>
+    <string name="chats_empty_filtered_title">No saved chats match</string>
+    <string name="chats_empty_filtered_subtitle">This search filters people and rooms you have already joined. Tap + below to add a new person.</string>
+    <string name="chats_empty_add_person">Add Person</string>
+    <string name="chats_empty_find_nearby">Find Nearby</string>
+    <string name="chats_tap_to_start">Tap to start chatting</string>
+    <string name="chats_badge_net">Net</string>
+    <string name="chats_badge_p2p">P2P</string>
+    <string name="fab_quick_actions_cd">Quick actions and add person</string>
+
+    <!-- Bottom '+' Quick Actions & Add Person -->
+    <string name="sheet_quick_actions_title">Start Messaging</string>
+    <string name="sheet_quick_actions_subtitle">Add people worldwide or create an encrypted room</string>
+    <string name="action_add_person">Add Person</string>
+    <string name="action_add_person_desc">Find someone by 6-digit User Number, email, or nickname</string>
+    <string name="action_find_nearby">Find Nearby Peers</string>
+    <string name="action_find_nearby_desc">Scan offline Bluetooth &amp; Wi-Fi Direct devices</string>
+    <string name="action_new_local_room">New Local Group Room</string>
+    <string name="action_new_local_room_desc">Offline group chat for nearby devices</string>
+    <string name="action_new_internet_room">New E2EE Internet Room</string>
+    <string name="action_new_internet_room_desc">Encrypted worldwide room with invite code</string>
+    <string name="action_join_room_code">Join Room by Code</string>
+    <string name="action_join_room_code_desc">Enter a room code to join a global E2EE room</string>
+
+    <string name="add_person_title">Add Person</string>
+    <string name="add_person_subtitle">Search worldwide by 6-digit User Number, email, or nickname.</string>
+    <string name="add_person_your_id">Your User Number</string>
+    <string name="action_copy">Copy</string>
+    <string name="copied_user_number">User Number copied</string>
+    <string name="add_person_input_label">User Number, email, or nickname</string>
+    <string name="add_person_input_placeholder">e.g. 482910 or name</string>
+    <string name="add_person_find_btn">Find</string>
+    <string name="add_person_results_header">People Found</string>
+    <string name="add_person_no_results">No matching user found. Check the 6-digit User Number or nickname.</string>
+    <string name="add_person_signin_required">Sign in with Google to search and add people worldwide over encrypted Internet Relay.</string>
+    <string name="add_person_chat_btn">Chat</string>
+
+    <!-- Nearby Radar -->
+    <string name="radar_title">Nearby Radar</string>
+    <string name="radar_subtitle">Bluetooth &amp; Wi-Fi Direct mesh</string>
+    <string name="radar_host_room">Host Room</string>
+    <string name="radar_visible_as">Visible as \"%1$s\"</string>
+    <string name="radar_paused">Discovery Paused</string>
+    <string name="radar_stats">%1$d connected · %2$d nearby</string>
+    <string name="radar_enable_nearby">Enable Nearby</string>
+    <string name="radar_pause">Pause Radar</string>
+    <string name="radar_go_discoverable">Go Discoverable</string>
+    <string name="radar_perm_title">Nearby Permission Needed</string>
+    <string name="radar_perm_desc">NearChat uses Bluetooth and Wi-Fi Direct purely to discover and message nearby devices without a server.</string>
+    <string name="radar_perm_cta">Grant Nearby Access</string>
+    <string name="radar_bt_wifi_off">Bluetooth &amp; Wi-Fi are off</string>
+    <string name="radar_bt_off">Bluetooth is turned off</string>
+    <string name="radar_wifi_off">Wi-Fi is turned off</string>
+    <string name="radar_radios_hint">Turn on both Bluetooth and Wi-Fi for reliable serverless discovery and fast transfers.</string>
+    <string name="radar_bt_settings">Bluetooth Settings</string>
+    <string name="radar_wifi_settings">Wi-Fi Settings</string>
+    <string name="radar_connected_peers">Connected Peers (%1$d)</string>
+    <string name="radar_local_rooms">Local Group Rooms (%1$d)</string>
+    <string name="radar_nearby_devices">Nearby Devices (%1$d)</string>
+    <string name="radar_listening">Listening for nearby devices…</string>
+    <string name="radar_listening_hint">Keep NearChat open on another nearby device to discover and pair directly.</string>
+    <string name="radar_paused_hint">Tap Go Discoverable above to advertise yourself and scan nearby.</string>
+    <string name="radar_connected_via_p2p">Connected directly via P2P</string>
+    <string name="radar_tap_connect">Tap Connect to verify &amp; chat</string>
+    <string name="radar_hosted_by">Hosted by %1$s · Code %2$s</string>
+    <string name="action_chat">Chat</string>
+    <string name="action_connect">Connect</string>
+    <string name="action_join">Join</string>
+
+    <!-- Internet Relay -->
+    <string name="internet_title">Internet Relay</string>
+    <string name="internet_subtitle">Worldwide end-to-end encrypted chat</string>
+    <string name="internet_e2ee_active">E2EE Active</string>
+    <string name="internet_search_joined_placeholder">Search joined Internet chats or #ID</string>
+    <string name="internet_gate_title">Encrypted Internet Relay</string>
+    <string name="internet_gate_desc">Chat worldwide with anyone over Wi-Fi or mobile data when they aren\'t in Bluetooth range. Every message is encrypted on your device.</string>
+    <string name="internet_gate_crypto">Hardware-backed ECDH P-256 + AES-256-GCM</string>
+    <string name="internet_gate_nearby_note">Nearby P2P Bluetooth/Wi-Fi Direct chats stay completely serverless and work without signing in.</string>
+    <string name="internet_signin_cta">Sign in with Google</string>
+    <string name="internet_signing_in">Signing in…</string>
+    <string name="internet_chats_header">JOINED INTERNET CHATS</string>
+    <string name="internet_empty_title">No Internet chats yet</string>
+    <string name="internet_empty_desc">Tap + to add someone worldwide by their 6-digit User Number, or join an encrypted room with a code.</string>
+    <string name="internet_worldwide_tip">Yes—you can chat worldwide here over internet with full E2EE.</string>
+
+    <!-- Chat Detail & Dialogs -->
+    <string name="chat_back_cd">Back to chats</string>
+    <string name="chat_e2ee_internet">E2EE Internet Relay</string>
+    <string name="chat_e2ee_internet_room">Internet E2EE Room %1$s</string>
+    <string name="chat_signin_to_send">Sign in on Internet tab to send</string>
+    <string name="chat_room_peers">Room %1$s · %2$d peers</string>
+    <string name="chat_room_no_peers">Room %1$s · No peers nearby</string>
+    <string name="chat_connected_p2p">Connected via E2EE P2P</string>
+    <string name="chat_offline_saved">Offline · History saved</string>
+    <string name="chat_banner_internet_signin">Sign in with Google on the Internet tab to resume encrypted cloud relay.</string>
+    <string name="chat_banner_room_empty">No connected peers in range right now. Messages wait until peers connect.</string>
+    <string name="chat_banner_peer_offline">%1$s is out of range. Pair on Nearby to resume live chat.</string>
+    <string name="chat_placeholder_internet">Encrypted message…</string>
+    <string name="chat_placeholder_nearby">Message nearby…</string>
+    <string name="chat_send_cd">Send message</string>
+    <string name="chat_attach_photo_cd">Send photo</string>
+    <string name="chat_attach_file_cd">Send file</string>
+    <string name="chat_menu_safety">Verify safety number</string>
+    <string name="chat_menu_timer">Disappearing timer</string>
+    <string name="chat_menu_delete">Delete conversation</string>
+    <string name="chat_delete_title">Delete Conversation?</string>
+    <string name="chat_delete_desc">This removes the saved local chat history for this conversation from your device.</string>
+    <string name="chat_receiving_photo">Receiving photo…</string>
+    <string name="chat_not_delivered">Not delivered</string>
+    <string name="action_delete">Delete</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_done">Done</string>
+    <string name="action_accept">Accept</string>
+    <string name="action_decline">Decline</string>
+    <string name="action_send">Send</string>
+    <string name="action_attach_photo">Send photo</string>
+    <string name="action_attach_file">Send file</string>
+    <string name="action_ephemeral_timer">Disappearing messages</string>
+    <string name="action_create_room">New Group Room</string>
+    <string name="action_start_radar">Go Discoverable</string>
+    <string name="action_stop_radar">Pause Radar</string>
+    <string name="action_grant_permissions">Enable Nearby Access</string>
+
+    <string name="ephemeral_title">Disappearing Messages</string>
+    <string name="ephemeral_subtitle">Choose how long new messages stay before vanishing.</string>
+    <string name="ephemeral_off_title">Off (Saved locally)</string>
+    <string name="ephemeral_off_desc">Messages stay in your device history.</string>
+    <string name="ephemeral_10s_title">10 seconds</string>
+    <string name="ephemeral_10s_desc">Auto-deletes 10 seconds after sending/receiving.</string>
+    <string name="ephemeral_30s_title">30 seconds</string>
+    <string name="ephemeral_30s_desc">Auto-deletes 30 seconds after sending/receiving.</string>
+    <string name="ephemeral_5m_title">5 minutes</string>
+    <string name="ephemeral_5m_desc">Auto-deletes 5 minutes after sending/receiving.</string>
+    <string name="ephemeral_exit_title">On disconnect</string>
+    <string name="ephemeral_exit_desc">Clears automatically when the link closes.</string>
+
+    <string name="pairing_incoming_title">Incoming Peer Request</string>
+    <string name="pairing_confirm_title">Confirm Peer Pairing</string>
+    <string name="pairing_wants_connect">%1$s wants to connect directly over Nearby P2P.</string>
+    <string name="pairing_code_label">VERIFICATION CODE</string>
+    <string name="pairing_verify_title">Verify Peer Connection</string>
+    <string name="pairing_verify_hint">Confirm this 4-digit code matches on both devices before chatting.</string>
+    <string name="e2ee_badge_label">End-to-End Encrypted</string>
+
+    <string name="room_create_local_title">New Local Group Room</string>
+    <string name="room_create_local_desc">Anyone connected nearby can discover and join this serverless room.</string>
+    <string name="room_create_inet_title">New E2EE Internet Room</string>
+    <string name="room_create_inet_desc">Creates an encrypted cloud room with a shareable room code.</string>
+    <string name="room_name_label">Room name</string>
+    <string name="room_name_placeholder">e.g. Trail Group, Study Table</string>
+    <string name="room_create_btn">Create Room</string>
+    <string name="room_join_title">Join Internet Room</string>
+    <string name="room_join_desc">Enter the room code shared by the room creator.</string>
+    <string name="room_code_label">Room code</string>
+    <string name="room_join_btn">Join Room</string>
+
+    <string name="safety_room_title">Room Encryption</string>
+    <string name="safety_dm_title">Verify Safety Number</string>
+    <string name="safety_room_desc">Messages in %1$s (%2$s) are encrypted end-to-end with an AES-256-GCM room key.</string>
+    <string name="safety_dm_desc">Your %1$s chat with %2$s is end-to-end encrypted using ECDH P-256 and AES-256-GCM.</string>
+    <string name="safety_room_code_label">ROOM INVITE CODE</string>
+    <string name="safety_fingerprint_label">SAFETY FINGERPRINT</string>
+    <string name="safety_compare_hint">Compare this 60-digit safety number with %1$s to confirm no interception.</string>
+    <string name="safety_pending_hint">Waiting for peer public key exchange to complete.</string>
+
+    <!-- Profile & Settings -->
+    <string name="profile_title">Profile &amp; Privacy</string>
+    <string name="profile_subtitle">Nearby P2P stays device-only. Internet Relay syncs only encrypted keys, your nickname, and User Number.</string>
+    <string name="profile_change_photo">Change Photo</string>
+    <string name="profile_remove_photo">Remove Photo</string>
+    <string name="profile_nickname_label">Nickname</string>
+    <string name="profile_save_btn">Save Profile</string>
+    <string name="profile_saved_snackbar">Profile saved &amp; synced</string>
+    <string name="profile_user_number_title">Your 6-Digit User Number</string>
+    <string name="profile_user_number_desc">Share this number so anyone worldwide can add you via the + button.</string>
+    <string name="profile_notifications_title">Message &amp; Pairing Alerts</string>
+    <string name="profile_notifications_desc">Show notifications for new messages and Nearby pairing requests</string>
+    <string name="profile_dynamic_color_title">Material You Dynamic Color</string>
+    <string name="profile_dynamic_color_desc">Adapt app colors to your Android wallpaper</string>
+    <string name="profile_account_title">Internet Relay Account</string>
+    <string name="profile_signed_in_as">Signed in as %1$s (%2$s)</string>
+    <string name="profile_signout_btn">Sign Out of Internet Relay</string>
+    <string name="profile_signed_out_msg">Signed out of Internet Relay</string>
+    <string name="profile_not_signed_in_desc">Not signed in. Use Add Person (+) or the Internet tab to sign in with Google for worldwide E2EE chat.</string>
+    <string name="profile_identity_title">Cryptographic Identity</string>
+    <string name="profile_clear_history_btn">Clear All Local Chat History</string>
+    <string name="profile_clear_confirm_title">Clear All Local History?</string>
+    <string name="profile_clear_confirm_desc">This deletes all saved conversations, messages, and cached media files on this device.</string>
+    <string name="profile_clear_confirm_btn">Clear All</string>
+    <string name="profile_cleared_snackbar">Local chat history cleared</string>
+    <string name="profile_worldwide_title">Worldwide &amp; Offline Modes</string>
+    <string name="profile_worldwide_desc">Nearby P2P works offline in your vicinity with zero server. Internet Mode lets you chat worldwide with anyone over Wi-Fi or mobile data using end-to-end encryption.</string>
+
+    <!-- Notifications -->
+    <string name="notif_channel_messages_name">Messages</string>
+    <string name="notif_channel_messages_desc">Notifications for new incoming encrypted messages</string>
+    <string name="notif_channel_pairing_name">Nearby Pairing</string>
+    <string name="notif_channel_pairing_desc">Alerts for incoming Bluetooth and Wi-Fi Direct pairing requests</string>
+    <string name="notif_encrypted_subtext">End-to-End Encrypted</string>
+    <string name="notif_pairing_title">Nearby Pairing Request</string>
+    <string name="notif_pairing_body">%1$s wants to pair nearby · Code %2$s</string>
+    <string name="empty_chats_title">No conversations yet</string>
+    <string name="empty_chats_subtitle">Tap + to add someone by 6-digit User Number or open Nearby to connect locally.</string>
+    <string name="empty_radar_title">Scanning nearby…</string>
+    <string name="empty_radar_subtitle">Make sure NearChat is open on another nearby device with Bluetooth and Wi-Fi turned on.</string>
+
+    <!-- Extra UI & Accessibility -->
+    <string name="split_pane_empty">Select a conversation or tap + to start an encrypted chat</string>
+    <string name="ephemeral_short_saved">Saved</string>
+    <string name="ephemeral_short_10s">10s</string>
+    <string name="ephemeral_short_30s">30s</string>
+    <string name="ephemeral_short_5m">5m</string>
+    <string name="ephemeral_short_exit">On exit</string>
+    <string name="room_local_default">Local Room</string>
+    <string name="room_inet_default">Encrypted Room</string>
+    <string name="room_inet_name_placeholder">e.g. Weekend Trip, Project Sync</string>
+    <string name="room_invite_suggested">Invite from search results</string>
+    <string name="chat_conversation_fallback">Conversation</string>
+    <string name="chat_options_cd">Conversation options</string>
+    <string name="chat_e2ee_verify_cd">Verify end-to-end encryption</string>
+    <string name="chat_close_photo_cd">Close photo</string>
+    <string name="chat_full_photo_cd">Full photo preview</string>
+    <string name="chat_shared_photo_cd">Shared photo</string>
+    <string name="chat_clear_search_cd">Clear search</string>
+    <string name="chat_file_transferring">File is still transferring.</string>
+    <string name="chat_file_missing">File is no longer available on device.</string>
+    <string name="chat_file_open_error">Unable to open file.</string>
+    <string name="chat_file_no_app">No installed app can open this file type.</string>
+    <string name="chat_file_open_chooser">Open %1$s</string>
+    <string name="internet_e2ee_key_ready">E2EE key ready</string>
+    <string name="internet_public_key_id">Your public key ID: %1$s</string>
+    <string name="internet_encrypted_fallback">End-to-end encrypted</string>
+    <string name="internet_search_empty_title">No matching Internet chats</string>
+    <string name="internet_search_empty_desc">Try clearing the filter or tap + to add someone new by 6-digit User Number.</string>
+    <string name="radar_dismiss_cd">Dismiss</string>
+    <string name="radar_disconnect_cd">Disconnect peer</string>
+    <string name="radar_paused_title">Radar is paused</string>
+    <string name="profile_peer_id">Peer ID: %1$s…</string>
+    <string name="profile_e2ee_key_id">E2EE Key ID: %1$s</string>
+    <string name="profile_notif_enabled_msg">Notifications enabled</string>
+    <string name="profile_notif_denied_msg">Notification permission was denied in Android settings</string>
+    <string name="cd_avatar_photo">Avatar photo</string>
+    <string name="cd_peer_avatar">Peer avatar</string>
+    <string name="cd_group_room">Group room</string>
+
+    <!-- Phase 3: Monogram, Borders, Quests, Banner, Cropper -->
+    <string name="onboarding_use_monogram">Use Monogram</string>
+    <string name="onboarding_avatar_border_title">Avatar Border</string>
+    <string name="onboarding_avatar_border_hint">Unlock more animated borders by completing Quests in Profile.</string>
+    <string name="cd_profile_banner">Profile background banner</string>
+    <string name="profile_change_banner">Crop Banner</string>
+    <string name="profile_remove_banner">Remove Banner</string>
+    <string name="profile_view_btn">View Profile</string>
+    <string name="crop_avatar_title">Crop Avatar Photo</string>
+    <string name="crop_banner_title">Crop Profile Background</string>
+    <string name="crop_reset_btn">Reset</string>
+    <string name="crop_gesture_hint">Pinch to zoom or drag to frame your photo</string>
+    <string name="crop_load_error">Unable to load selected image</string>
+    <string name="crop_zoom_label">Zoom</string>
+    <string name="crop_apply_btn">Apply Crop</string>
+
+    <string name="borders_section_title">Avatar Borders</string>
+    <string name="borders_section_desc">Complete quests to unlock glowing frames. VIP borders unlock automatically.</string>
+    <string name="quests_section_title">Unlock Quests</string>
+    <string name="quest_unlocked_chip">Unlocked · %1$s</string>
+    <string name="quest_unlocked_banner">Quest complete! Unlocked border: %1$s</string>
+    <string name="border_classic_name">Classic</string>
+    <string name="border_classic_hint">Default ring unlocked for everyone</string>
+    <string name="border_emerald_name">Emerald Pulse</string>
+    <string name="border_emerald_hint">Send 1 voice note to unlock</string>
+    <string name="border_cyber_gold_name">Cyber Gold</string>
+    <string name="border_cyber_gold_hint">Create 1 custom sticker to unlock</string>
+    <string name="border_aurora_name">Aurora Mesh</string>
+    <string name="border_aurora_hint">Send 1 document file to unlock</string>
+    <string name="border_crystal_name">Crystal Halo</string>
+    <string name="border_crystal_hint">Send 10 encrypted messages or join rooms to unlock</string>
+    <string name="border_diamond_name">Diamond Prism</string>
+    <string name="border_diamond_hint">Exclusive animated Diamond border for eyediamond89@gmail.com</string>
+    <string name="quest_voice_title">First Voice Note</string>
+    <string name="quest_voice_desc">Hold the mic button to send 1 push-to-talk voice note</string>
+    <string name="quest_sticker_title">Sticker Creator</string>
+    <string name="quest_sticker_desc">Design and send 1 custom photo sticker in chat</string>
+    <string name="quest_document_title">Document Courier</string>
+    <string name="quest_document_desc">Share 1 document or file via attachment</string>
+    <string name="quest_encrypted_title">Cipher Veteran</string>
+    <string name="quest_encrypted_desc">Send encrypted messages or join rooms (10 points)</string>
+
+    <!-- Voice Notes, Read Checks, Stickers & Docs -->
+    <string name="chat_tap_open_doc">Tap to open</string>
+    <string name="voice_mic_cd">Hold to record voice note</string>
+    <string name="voice_play_cd">Play voice note</string>
+    <string name="voice_pause_cd">Pause voice note</string>
+    <string name="voice_note_label">Voice note</string>
+    <string name="voice_hold_hint">Hold the mic button while speaking, release to send</string>
+    <string name="voice_permission_denied">Microphone permission is needed to record voice notes</string>
+    <string name="voice_record_error">Unable to start audio recording on this device</string>
+    <string name="voice_slide_cancel_hint">Slide left to cancel</string>
+    <string name="status_sending_cd">Sending</string>
+    <string name="status_sent_cd">Sent</string>
+    <string name="status_delivered_cd">Delivered</string>
+    <string name="status_read_cd">Read</string>
+
+    <string name="stickers_drawer_title">Stickers</string>
+    <string name="stickers_create_btn">Create Sticker</string>
+    <string name="cd_custom_sticker">Custom sticker</string>
+    <string name="sticker_maker_title">In-Chat Sticker Maker</string>
+    <string name="sticker_maker_subtitle">Pick a photo, pinch &amp; frame your cutout, add a label, and send.</string>
+    <string name="sticker_pick_photo">Choose Photo</string>
+    <string name="sticker_shape_circle">Circle</string>
+    <string name="sticker_shape_rounded">Rounded</string>
+    <string name="sticker_change_photo">Change Photo</string>
+    <string name="sticker_label_input">Sticker caption (optional)</string>
+    <string name="sticker_label_hint">e.g. NICE!, BRB, LOL</string>
+    <string name="sticker_save_send_btn">Save &amp; Send</string>
+    <string name="sticker_wave_hi">Wave Hi</string>
+    <string name="sticker_lock_shield">E2EE Safe</string>
+    <string name="sticker_gg_spark">GG Spark</string>
+    <string name="sticker_heart_pulse">Love</string>
+    <string name="sticker_coffee_chill">Chill</string>
+    <string name="sticker_rocket_go">Rocket</string>
+    <string name="sticker_thumbs_mint">Star</string>
+    <string name="sticker_diamond_wow">Diamond</string>
+
+    <!-- Typing Email Verification & Credits -->
+    <string name="email_verified_badge">Email Verified</string>
+    <string name="email_unverified_badge">Email Unverified</string>
+    <string name="email_verify_send_btn">Send Verification Link</string>
+    <string name="email_verify_check_btn">Check Status</string>
+    <string name="email_verify_sent_msg">Verification email sent. Open the link in your inbox, then tap Check Status.</string>
+    <string name="email_verify_confirmed_msg">Your email is verified!</string>
+    <string name="email_verify_pending_msg">Not verified yet. Please check your email inbox first.</string>
+    <string name="email_check_title">Email Security Verification</string>
+    <string name="email_check_desc">Enter the 4-character verification code below to confirm typing-email lookup.</string>
+    <string name="email_check_code_label">Code</string>
+    <string name="email_check_invalid_format">Please enter a valid email address.</string>
+    <string name="email_check_wrong_code">Security code does not match. Please enter the 4 characters shown.</string>
+
+    <string name="profile_credits_title">Developer Credits</string>
+    <string name="profile_credits_body">Created and invented by EZRA vibe coder</string>
+
+    <!-- Elite Borders & Badges -->
+    <string name="border_quantum_name">Quantum Singularity</string>
+    <string name="border_quantum_hint">Send 50 voice notes, 25 stickers, and 25 documents</string>
+    <string name="border_solar_name">Solar Flare</string>
+    <string name="border_solar_hint">Send 100 encrypted messages</string>
+    <string name="border_obsidian_name">Obsidian Void</string>
+    <string name="border_obsidian_hint">Join 20 rooms and share 50 stories</string>
+    <string name="border_celestial_name">Celestial Crown</string>
+    <string name="border_celestial_hint">Send 200 messages, 15 stories, and 5 voice calls</string>
+    <string name="border_matrix_name">Cyber Matrix</string>
+    <string name="border_matrix_hint">Share 40 encrypted stories</string>
+
+    <string name="badge_og_name">OG Pioneer</string>
+    <string name="badge_og_desc">Early adopter of NearChat secure mesh</string>
+    <string name="badge_top_chat_name">Top Chat</string>
+    <string name="badge_top_chat_desc">Master communicator across networks</string>
+    <string name="badge_voice_name">Voice Maestro</string>
+    <string name="badge_voice_desc">Expert in push-to-talk voice relay</string>
+    <string name="badge_sticker_name">Sticker Master</string>
+    <string name="badge_sticker_desc">Creator of custom encrypted stickers</string>
+    <string name="badge_security_name">Security Expert</string>
+    <string name="badge_security_desc">Guardian of end-to-end cryptography</string>
+    <string name="badge_vip_name">Diamond VIP</string>
+    <string name="badge_vip_desc">Exclusive verified VIP status</string>
+    <string name="badge_admin_name">Master Admin</string>
+    <string name="badge_admin_desc">NearChat system controller &amp; moderator</string>
+
+    <string name="quest_quantum_title">Quantum Mastery</string>
+    <string name="quest_quantum_desc">Complete voice notes, custom stickers &amp; docs (50 pts)</string>
+    <string name="quest_solar_title">Solar Energy</string>
+    <string name="quest_solar_desc">Send 100 encrypted chat messages</string>
+    <string name="quest_obsidian_title">Obsidian Vault</string>
+    <string name="quest_obsidian_desc">Join 20 rooms and share 50 stories</string>
+    <string name="quest_celestial_title">Celestial Majesty</string>
+    <string name="quest_celestial_desc">Send 200 messages, 15 stories, and 5 voice calls</string>
+    <string name="quest_matrix_title">Matrix Hacker</string>
+    <string name="quest_matrix_desc">Share 40 encrypted stories</string>
+
+    <!-- Control Section & Owner Panel -->
+    <string name="control_section_title">Admin Control Center</string>
+    <string name="control_section_desc">Special controls for eyediamond89@gmail.com</string>
+    <string name="grant_border_label">Grant Border by User #</string>
+    <string name="grant_badge_label">Grant Badge by User #</string>
+    <string name="report_logs_title">User Report Logs</string>
+    <string name="reason_input_hint">Reason for report (spam, harassment, etc.)</string>
+    <string name="report_submit_btn">Submit Report</string>
+    <string name="report_dialog_title">Report User / Message</string>
+    <string name="action_report">Report</string>
+    <string name="blocked_users_title">Blocked Users</string>
+
+    <!-- Calls & Stories -->
+    <string name="voice_call_btn">Voice Call</string>
+    <string name="video_call_btn">Video Call</string>
+    <string name="call_title_voice">Secure Voice Call</string>
+    <string name="call_title_video">Secure Video Call</string>
+    <string name="call_status_ringing">Ringing secure line…</string>
+    <string name="call_status_connected">Connected · E2EE Active</string>
+    <string name="action_end_call">End Call</string>
+    <string name="action_mute">Mute</string>
+    <string name="action_speaker">Speaker</string>
+    <string name="action_camera">Camera</string>
+
+    <string name="stories_tab_title">Stories</string>
+    <string name="stories_my_story">My Story</string>
+    <string name="stories_add_btn">Add Story</string>
+    <string name="stories_viewers_label">Viewers (%1$d)</string>
+    <string name="stories_reply_hint">Reply to story…</string>
+
+    <!-- Group Roles -->
+    <string name="role_owner">Owner</string>
+    <string name="role_admin">Admin</string>
+    <string name="role_vip">VIP</string>
+    <string name="role_member">Member</string>
+    <string name="assign_role_title">Manage Member Role</string>
+    <string name="block_user_btn">Block User</string>
+    <string name="unblock_user_btn">Unblock</string>
+</resources>

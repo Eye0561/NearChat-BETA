@@ -1,0 +1,164 @@
+{
+  "entities": {
+    "UserAccount": {
+      "title": "UserAccount",
+      "description": "Private authenticated user settings and email hash owned strictly by the signed-in user.",
+      "type": "object",
+      "properties": {
+        "uid": { "type": "string", "description": "Firebase Auth UID" },
+        "emailHash": { "type": "string", "description": "SHA-256 hex digest of lowercase email" },
+        "userNumber": { "type": "string", "description": "Auto-assigned 6-digit user number" },
+        "nickname": { "type": "string", "description": "User display nickname" },
+        "publicKeyBase64": { "type": "string", "description": "Base64 X.509 ECDH P-256 public key" },
+        "createdAt": { "type": "string", "format": "date-time", "description": "Server timestamp on creation" },
+        "updatedAt": { "type": "string", "format": "date-time", "description": "Server timestamp on update" }
+      },
+      "required": ["uid", "emailHash", "userNumber", "nickname", "publicKeyBase64", "createdAt", "updatedAt"]
+    },
+    "DirectoryProfile": {
+      "title": "DirectoryProfile",
+      "description": "Public E2EE directory entry without raw email PII for nickname search, visual borders/banners, and public key exchange.",
+      "type": "object",
+      "properties": {
+        "uid": { "type": "string", "description": "Firebase Auth UID" },
+        "userNumber": { "type": "string", "description": "Auto-assigned 6-digit user number" },
+        "nickname": { "type": "string", "description": "Display nickname" },
+        "nicknameLower": { "type": "string", "description": "Lowercase nickname for prefix search" },
+        "avatarEmoji": { "type": "string", "description": "Legacy optional badge" },
+        "avatarColorIndex": { "type": "integer", "description": "Swatch color index 0-7" },
+        "avatarBorderId": { "type": "string", "description": "Unlocked avatar border identifier" },
+        "avatarThumbnailBase64": { "type": "string", "description": "Optional compact Base64 avatar thumbnail" },
+        "bannerThumbnailBase64": { "type": "string", "description": "Optional compact Base64 16:9 profile banner thumbnail" },
+        "emailVerified": { "type": "boolean", "description": "Whether Firebase Auth email is verified" },
+        "publicKeyBase64": { "type": "string", "description": "Base64 X.509 ECDH P-256 public key" },
+        "createdAt": { "type": "string", "format": "date-time", "description": "Server timestamp on creation" },
+        "updatedAt": { "type": "string", "format": "date-time", "description": "Server timestamp on update" }
+      },
+      "required": ["uid", "userNumber", "nickname", "nicknameLower", "avatarColorIndex", "publicKeyBase64", "createdAt", "updatedAt"]
+    },
+    "EmailLookup": {
+      "title": "EmailLookup",
+      "description": "Direct SHA-256 email hash lookup pointing to a user's UID and public key without listing.",
+      "type": "object",
+      "properties": {
+        "uid": { "type": "string", "description": "Owner Firebase Auth UID" },
+        "userNumber": { "type": "string", "description": "Owner 6-digit user number" },
+        "nickname": { "type": "string", "description": "Owner display nickname" },
+        "avatarEmoji": { "type": "string", "description": "Legacy optional badge" },
+        "avatarColorIndex": { "type": "integer", "description": "Swatch color index 0-7" },
+        "avatarBorderId": { "type": "string", "description": "Unlocked avatar border identifier" },
+        "emailVerified": { "type": "boolean", "description": "Whether Firebase Auth email is verified" },
+        "publicKeyBase64": { "type": "string", "description": "Base64 X.509 ECDH P-256 public key" },
+        "updatedAt": { "type": "string", "format": "date-time", "description": "Server timestamp on update" }
+      },
+      "required": ["uid", "nickname", "avatarColorIndex", "publicKeyBase64", "updatedAt"]
+    },
+    "NumberLookup": {
+      "title": "NumberLookup",
+      "description": "Direct 6-digit user number lookup pointing to a user's UID and public key without listing.",
+      "type": "object",
+      "properties": {
+        "uid": { "type": "string", "description": "Owner Firebase Auth UID" },
+        "userNumber": { "type": "string", "description": "6-digit user number matching document ID" },
+        "nickname": { "type": "string", "description": "Owner display nickname" },
+        "avatarEmoji": { "type": "string", "description": "Legacy optional badge" },
+        "avatarColorIndex": { "type": "integer", "description": "Swatch color index 0-7" },
+        "avatarBorderId": { "type": "string", "description": "Unlocked avatar border identifier" },
+        "avatarThumbnailBase64": { "type": "string", "description": "Optional compact Base64 avatar thumbnail" },
+        "bannerThumbnailBase64": { "type": "string", "description": "Optional compact Base64 16:9 banner thumbnail" },
+        "emailVerified": { "type": "boolean", "description": "Whether Firebase Auth email is verified" },
+        "publicKeyBase64": { "type": "string", "description": "Base64 X.509 ECDH P-256 public key" },
+        "updatedAt": { "type": "string", "format": "date-time", "description": "Server timestamp on update" }
+      },
+      "required": ["uid", "userNumber", "nickname", "avatarColorIndex", "publicKeyBase64", "updatedAt"]
+    },
+    "RoomInvite": {
+      "title": "RoomInvite",
+      "description": "Direct lookup entry for joining an Internet group room by exact room code.",
+      "type": "object",
+      "properties": {
+        "roomCode": { "type": "string", "description": "6-char room code" },
+        "conversationId": { "type": "string", "description": "Target conversation document ID" },
+        "title": { "type": "string", "description": "Room display title" },
+        "creatorUid": { "type": "string", "description": "Creator Firebase Auth UID" },
+        "createdAt": { "type": "string", "format": "date-time", "description": "Server timestamp on creation" }
+      },
+      "required": ["roomCode", "conversationId", "title", "creatorUid", "createdAt"]
+    },
+    "RelayConversation": {
+      "title": "RelayConversation",
+      "description": "Encrypted 1-on-1 or group room relay metadata stored in Firestore.",
+      "type": "object",
+      "properties": {
+        "type": { "type": "string", "enum": ["DIRECT", "GROUP_ROOM"], "description": "Conversation type" },
+        "title": { "type": "string", "description": "Room title or generic direct label" },
+        "roomCode": { "type": "string", "description": "Optional group room code" },
+        "creatorUid": { "type": "string", "description": "Creator UID" },
+        "memberUids": { "type": "array", "description": "List of participant UIDs (max 25)" },
+        "memberNicknames": { "type": "object", "description": "Map of UID to nickname" },
+        "memberEmojis": { "type": "object", "description": "Map of UID to legacy emoji" },
+        "memberColors": { "type": "object", "description": "Map of UID to color index" },
+        "memberBorders": { "type": "object", "description": "Map of UID to avatar border ID" },
+        "memberPublicKeys": { "type": "object", "description": "Map of UID to ECDH public key Base64" },
+        "wrappedRoomKeys": { "type": "object", "description": "Map of UID to AES-wrapped group room key" },
+        "ephemeralTtlSeconds": { "type": "integer", "description": "Disappearing message preset (-1, 0, 10, 30, 300)" },
+        "lastMessagePreview": { "type": "string", "description": "Generic encrypted status preview (never plaintext)" },
+        "createdAt": { "type": "string", "format": "date-time", "description": "Server timestamp on creation" },
+        "updatedAt": { "type": "string", "format": "date-time", "description": "Server timestamp on update" }
+      },
+      "required": ["type", "title", "creatorUid", "memberUids", "memberNicknames", "memberEmojis", "memberColors", "memberPublicKeys", "wrappedRoomKeys", "ephemeralTtlSeconds", "lastMessagePreview", "createdAt", "updatedAt"]
+    },
+    "RelayMessage": {
+      "title": "RelayMessage",
+      "description": "End-to-end encrypted message envelope relayed via Firestore.",
+      "type": "object",
+      "properties": {
+        "memberUids": { "type": "array", "description": "Denormalized participant UIDs matching parent conversation" },
+        "senderUid": { "type": "string", "description": "Sender Firebase Auth UID" },
+        "senderName": { "type": "string", "description": "Sender display nickname" },
+        "senderAvatarEmoji": { "type": "string", "description": "Sender legacy emoji" },
+        "senderAvatarColorIndex": { "type": "integer", "description": "Sender avatar swatch index" },
+        "senderBorderId": { "type": "string", "description": "Sender avatar border ID" },
+        "type": { "type": "string", "enum": ["TEXT", "IMAGE", "FILE", "VOICE", "STICKER", "SYSTEM"], "description": "Message type" },
+        "ciphertextBase64": { "type": "string", "description": "AES-256-GCM encrypted JSON payload" },
+        "ivBase64": { "type": "string", "description": "12-byte GCM IV in Base64" },
+        "mediaCiphertextBase64": { "type": "string", "description": "Optional AES-256-GCM encrypted attachment bytes" },
+        "mediaIvBase64": { "type": "string", "description": "Optional 12-byte GCM IV for encrypted attachment" },
+        "readByUids": { "type": "array", "description": "UIDs that have read this message" },
+        "ttlSeconds": { "type": "integer", "description": "Disappearing TTL seconds" },
+        "createdAt": { "type": "string", "format": "date-time", "description": "Server timestamp on creation" }
+      },
+      "required": ["memberUids", "senderUid", "senderName", "senderAvatarColorIndex", "type", "ciphertextBase64", "ivBase64", "ttlSeconds", "createdAt"]
+    }
+  },
+  "firestore": {
+    "/users/{userId}": {
+      "schema": { "$ref": "#/entities/UserAccount" },
+      "description": "Private owner-only user account state."
+    },
+    "/directory/{userId}": {
+      "schema": { "$ref": "#/entities/DirectoryProfile" },
+      "description": "Public E2EE key and nickname directory without raw email PII."
+    },
+    "/email_lookup/{emailHash}": {
+      "schema": { "$ref": "#/entities/EmailLookup" },
+      "description": "Direct SHA-256 email hash lookup for adding contacts."
+    },
+    "/number_lookup/{userNumber}": {
+      "schema": { "$ref": "#/entities/NumberLookup" },
+      "description": "Direct 6-digit user number lookup for adding contacts."
+    },
+    "/room_invites/{roomCode}": {
+      "schema": { "$ref": "#/entities/RoomInvite" },
+      "description": "Direct room-code lookup for joining Internet group rooms."
+    },
+    "/conversations/{conversationId}": {
+      "schema": { "$ref": "#/entities/RelayConversation" },
+      "description": "Encrypted 1-on-1 and group room relay metadata."
+    },
+    "/conversations/{conversationId}/messages/{messageId}": {
+      "schema": { "$ref": "#/entities/RelayMessage" },
+      "description": "End-to-end encrypted message envelopes scoped by denormalized memberUids."
+    }
+  }
+}

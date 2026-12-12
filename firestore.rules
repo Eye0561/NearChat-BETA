@@ -1,0 +1,304 @@
+rules_version = '2';
+
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    // Global safety net
+    match /{document=**} {
+      allow read, write: if false;
+    }
+
+    function isSignedIn() {
+      return request.auth != null;
+    }
+
+    function isValidId(id) {
+      return id is string && id.size() >= 1 && id.size() <= 128 && id.matches('^[a-zA-Z0-9_\\-]+$');
+    }
+
+    function isValidEmailHash(hash) {
+      return hash is string && hash.size() == 64 && hash.matches('^[a-f0-9]{64}$');
+    }
+
+    function isValidRoomCode(code) {
+      return code is string && code.size() >= 4 && code.size() <= 12 && code.matches('^[A-Z0-9]+$');
+    }
+
+    function isValidUserNumber(num) {
+      return num is string && num.size() == 6 && num.matches('^[0-9]{6}$');
+    }
+
+    function isValidBorderId(borderId) {
+      return borderId is string && borderId in ['classic', 'emerald_pulse', 'cyber_gold', 'aurora_mesh', 'crystal_halo', 'diamond_prism'];
+    }
+
+    function incoming() {
+      return request.resource.data;
+    }
+
+    function existing() {
+      return resource.data;
+    }
+
+    function isValidTimestamp(ts) {
+      return ts is timestamp && ts <= request.time;
+    }
+
+    function isValidUserAccount(data) {
+      return data.uid is string && data.uid == request.auth.uid &&
+             isValidEmailHash(data.emailHash) &&
+             isValidUserNumber(data.userNumber) &&
+             data.nickname is string && data.nickname.size() >= 1 && data.nickname.size() <= 40 &&
+             data.publicKeyBase64 is string && data.publicKeyBase64.size() >= 32 && data.publicKeyBase64.size() <= 512 &&
+             isValidTimestamp(data.createdAt) &&
+             isValidTimestamp(data.updatedAt);
+    }
+
+    function isValidDirectoryProfile(data) {
+      return data.uid is string && data.uid == request.auth.uid &&
+             isValidUserNumber(data.userNumber) &&
+             data.nickname is string && data.nickname.size() >= 1 && data.nickname.size() <= 40 &&
+             data.nicknameLower is string && data.nicknameLower.size() >= 1 && data.nicknameLower.size() <= 40 &&
+             (!('avatarEmoji' in data) || (data.avatarEmoji is string && data.avatarEmoji.size() <= 16)) &&
+             data.avatarColorIndex is int && data.avatarColorIndex >= 0 && data.avatarColorIndex <= 7 &&
+             (!('avatarBorderId' in data) || isValidBorderId(data.avatarBorderId)) &&
+             (!('avatarThumbnailBase64' in data) || (data.avatarThumbnailBase64 is string && data.avatarThumbnailBase64.size() <= 25000)) &&
+             (!('bannerThumbnailBase64' in data) || (data.bannerThumbnailBase64 is string && data.bannerThumbnailBase64.size() <= 45000)) &&
+             (!('emailVerified' in data) || data.emailVerified is bool) &&
+             data.publicKeyBase64 is string && data.publicKeyBase64.size() >= 32 && data.publicKeyBase64.size() <= 512 &&
+             isValidTimestamp(data.createdAt) &&
+             isValidTimestamp(data.updatedAt);
+    }
+
+    function isValidEmailLookup(data) {
+      return data.uid is string && data.uid == request.auth.uid &&
+             (!('userNumber' in data) || isValidUserNumber(data.userNumber)) &&
+             data.nickname is string && data.nickname.size() >= 1 && data.nickname.size() <= 40 &&
+             (!('avatarEmoji' in data) || (data.avatarEmoji is string && data.avatarEmoji.size() <= 16)) &&
+             data.avatarColorIndex is int && data.avatarColorIndex >= 0 && data.avatarColorIndex <= 7 &&
+             (!('avatarBorderId' in data) || isValidBorderId(data.avatarBorderId)) &&
+             (!('emailVerified' in data) || data.emailVerified is bool) &&
+             data.publicKeyBase64 is string && data.publicKeyBase64.size() >= 32 && data.publicKeyBase64.size() <= 512 &&
+             isValidTimestamp(data.updatedAt);
+    }
+
+    function isValidNumberLookup(data, numberParam) {
+      return data.uid is string && data.uid == request.auth.uid &&
+             isValidUserNumber(data.userNumber) &&
+             data.userNumber == numberParam &&
+             data.nickname is string && data.nickname.size() >= 1 && data.nickname.size() <= 40 &&
+             (!('avatarEmoji' in data) || (data.avatarEmoji is string && data.avatarEmoji.size() <= 16)) &&
+             data.avatarColorIndex is int && data.avatarColorIndex >= 0 && data.avatarColorIndex <= 7 &&
+             (!('avatarBorderId' in data) || isValidBorderId(data.avatarBorderId)) &&
+             (!('avatarThumbnailBase64' in data) || (data.avatarThumbnailBase64 is string && data.avatarThumbnailBase64.size() <= 25000)) &&
+             (!('bannerThumbnailBase64' in data) || (data.bannerThumbnailBase64 is string && data.bannerThumbnailBase64.size() <= 45000)) &&
+             (!('emailVerified' in data) || data.emailVerified is bool) &&
+             data.publicKeyBase64 is string && data.publicKeyBase64.size() >= 32 && data.publicKeyBase64.size() <= 512 &&
+             isValidTimestamp(data.updatedAt);
+    }
+
+    function isValidRoomInvite(data) {
+      return isValidRoomCode(data.roomCode) &&
+             isValidId(data.conversationId) &&
+             data.title is string && data.title.size() >= 1 && data.title.size() <= 60 &&
+             data.creatorUid is string && data.creatorUid == request.auth.uid &&
+             isValidTimestamp(data.createdAt);
+    }
+
+    function isValidConversation(data) {
+      return data.type in ['DIRECT', 'GROUP_ROOM'] &&
+             data.title is string && data.title.size() >= 1 && data.title.size() <= 60 &&
+             (!('roomCode' in data) || isValidRoomCode(data.roomCode)) &&
+             data.creatorUid is string && data.creatorUid.size() >= 1 && data.creatorUid.size() <= 128 &&
+             data.memberUids is list && data.memberUids.size() >= 1 && data.memberUids.size() <= 25 &&
+             data.memberUids[0] is string &&
+             data.memberNicknames is map && data.memberNicknames.size() <= 25 &&
+             data.memberEmojis is map && data.memberEmojis.size() <= 25 &&
+             data.memberColors is map && data.memberColors.size() <= 25 &&
+             (!('memberBorders' in data) || (data.memberBorders is map && data.memberBorders.size() <= 25)) &&
+             data.memberPublicKeys is map && data.memberPublicKeys.size() <= 25 &&
+             data.wrappedRoomKeys is map && data.wrappedRoomKeys.size() <= 25 &&
+             data.ephemeralTtlSeconds in [-1, 0, 10, 30, 300] &&
+             data.lastMessagePreview is string && data.lastMessagePreview.size() <= 120 &&
+             isValidTimestamp(data.createdAt) &&
+             isValidTimestamp(data.updatedAt);
+    }
+
+    function isValidRelayMessage(data) {
+      return data.memberUids is list && data.memberUids.size() >= 1 && data.memberUids.size() <= 25 &&
+             data.memberUids[0] is string &&
+             data.senderUid is string && data.senderUid == request.auth.uid &&
+             data.senderName is string && data.senderName.size() >= 1 && data.senderName.size() <= 40 &&
+             (!('senderAvatarEmoji' in data) || (data.senderAvatarEmoji is string && data.senderAvatarEmoji.size() <= 16)) &&
+             data.senderAvatarColorIndex is int && data.senderAvatarColorIndex >= 0 && data.senderAvatarColorIndex <= 7 &&
+             (!('senderBorderId' in data) || isValidBorderId(data.senderBorderId)) &&
+             data.type in ['TEXT', 'IMAGE', 'FILE', 'VOICE', 'STICKER', 'SYSTEM'] &&
+             data.ciphertextBase64 is string && data.ciphertextBase64.size() >= 1 && data.ciphertextBase64.size() <= 12000 &&
+             data.ivBase64 is string && data.ivBase64.size() >= 12 && data.ivBase64.size() <= 64 &&
+             (!('mediaCiphertextBase64' in data) || (data.mediaCiphertextBase64 is string && data.mediaCiphertextBase64.size() <= 900000)) &&
+             (!('mediaIvBase64' in data) || (data.mediaIvBase64 is string && data.mediaIvBase64.size() >= 12 && data.mediaIvBase64.size() <= 64)) &&
+             (!('readByUids' in data) || (data.readByUids is list && data.readByUids.size() <= 25)) &&
+             data.ttlSeconds in [-1, 0, 10, 30, 300] &&
+             isValidTimestamp(data.createdAt);
+    }
+
+    match /users/{userId} {
+      allow get, list: if isSignedIn() && request.auth.uid == userId;
+
+      allow create: if isSignedIn() &&
+                       isValidId(userId) &&
+                       request.auth.uid == userId &&
+                       incoming().keys().hasAll(['uid', 'emailHash', 'userNumber', 'nickname', 'publicKeyBase64', 'createdAt', 'updatedAt']) &&
+                       incoming().keys().hasOnly(['uid', 'emailHash', 'userNumber', 'nickname', 'publicKeyBase64', 'createdAt', 'updatedAt']) &&
+                       isValidUserAccount(incoming());
+
+      allow update: if isSignedIn() &&
+                       isValidId(userId) &&
+                       request.auth.uid == userId &&
+                       isValidUserAccount(incoming()) &&
+                       incoming().uid == existing().uid &&
+                       incoming().createdAt == existing().createdAt &&
+                       incoming().diff(existing()).affectedKeys().hasOnly(['emailHash', 'userNumber', 'nickname', 'publicKeyBase64', 'updatedAt']);
+
+      allow delete: if isSignedIn() && isValidId(userId) && request.auth.uid == userId;
+    }
+
+    match /directory/{userId} {
+      allow get: if isSignedIn() && isValidId(userId);
+      allow list: if isSignedIn() &&
+                     request.query.limit != null &&
+                     request.query.limit <= 20 &&
+                     resource.data.nicknameLower >= "";
+
+      allow create: if isSignedIn() &&
+                       isValidId(userId) &&
+                       request.auth.uid == userId &&
+                       incoming().keys().hasAll(['uid', 'userNumber', 'nickname', 'nicknameLower', 'avatarColorIndex', 'publicKeyBase64', 'createdAt', 'updatedAt']) &&
+                       incoming().keys().hasOnly(['uid', 'userNumber', 'nickname', 'nicknameLower', 'avatarEmoji', 'avatarColorIndex', 'avatarBorderId', 'avatarThumbnailBase64', 'bannerThumbnailBase64', 'emailVerified', 'publicKeyBase64', 'createdAt', 'updatedAt']) &&
+                       isValidDirectoryProfile(incoming());
+
+      allow update: if isSignedIn() &&
+                       isValidId(userId) &&
+                       request.auth.uid == userId &&
+                       isValidDirectoryProfile(incoming()) &&
+                       incoming().uid == existing().uid &&
+                       incoming().createdAt == existing().createdAt &&
+                       incoming().diff(existing()).affectedKeys().hasOnly(['userNumber', 'nickname', 'nicknameLower', 'avatarEmoji', 'avatarColorIndex', 'avatarBorderId', 'avatarThumbnailBase64', 'bannerThumbnailBase64', 'emailVerified', 'publicKeyBase64', 'updatedAt']);
+
+      allow delete: if isSignedIn() && isValidId(userId) && request.auth.uid == userId;
+    }
+
+    match /email_lookup/{emailHash} {
+      allow get: if isSignedIn() && isValidEmailHash(emailHash);
+      allow list: if false;
+
+      allow create: if isSignedIn() &&
+                       isValidEmailHash(emailHash) &&
+                       incoming().keys().hasAll(['uid', 'nickname', 'avatarColorIndex', 'publicKeyBase64', 'updatedAt']) &&
+                       incoming().keys().hasOnly(['uid', 'userNumber', 'nickname', 'avatarEmoji', 'avatarColorIndex', 'avatarBorderId', 'emailVerified', 'publicKeyBase64', 'updatedAt']) &&
+                       isValidEmailLookup(incoming());
+
+      allow update: if isSignedIn() &&
+                       isValidEmailHash(emailHash) &&
+                       existing().uid == request.auth.uid &&
+                       isValidEmailLookup(incoming()) &&
+                       incoming().uid == existing().uid &&
+                       incoming().diff(existing()).affectedKeys().hasOnly(['userNumber', 'nickname', 'avatarEmoji', 'avatarColorIndex', 'avatarBorderId', 'emailVerified', 'publicKeyBase64', 'updatedAt']);
+
+      allow delete: if isSignedIn() && isValidEmailHash(emailHash) && existing().uid == request.auth.uid;
+    }
+
+    match /number_lookup/{userNumber} {
+      allow get: if isSignedIn() && isValidUserNumber(userNumber);
+      allow list: if false;
+
+      allow create: if isSignedIn() &&
+                       isValidUserNumber(userNumber) &&
+                       incoming().keys().hasAll(['uid', 'userNumber', 'nickname', 'avatarColorIndex', 'publicKeyBase64', 'updatedAt']) &&
+                       incoming().keys().hasOnly(['uid', 'userNumber', 'nickname', 'avatarEmoji', 'avatarColorIndex', 'avatarBorderId', 'avatarThumbnailBase64', 'bannerThumbnailBase64', 'emailVerified', 'publicKeyBase64', 'updatedAt']) &&
+                       isValidNumberLookup(incoming(), userNumber);
+
+      allow update: if isSignedIn() &&
+                       isValidUserNumber(userNumber) &&
+                       existing().uid == request.auth.uid &&
+                       isValidNumberLookup(incoming(), userNumber) &&
+                       incoming().uid == existing().uid &&
+                       incoming().userNumber == existing().userNumber &&
+                       incoming().diff(existing()).affectedKeys().hasOnly(['nickname', 'avatarEmoji', 'avatarColorIndex', 'avatarBorderId', 'avatarThumbnailBase64', 'bannerThumbnailBase64', 'emailVerified', 'publicKeyBase64', 'updatedAt']);
+
+      allow delete: if isSignedIn() && isValidUserNumber(userNumber) && existing().uid == request.auth.uid;
+    }
+
+    match /room_invites/{roomCode} {
+      allow get: if isSignedIn() && isValidRoomCode(roomCode);
+      allow list: if false;
+
+      allow create: if isSignedIn() &&
+                       isValidRoomCode(roomCode) &&
+                       incoming().keys().hasAll(['roomCode', 'conversationId', 'title', 'creatorUid', 'createdAt']) &&
+                       incoming().keys().hasOnly(['roomCode', 'conversationId', 'title', 'creatorUid', 'createdAt']) &&
+                       isValidRoomInvite(incoming());
+
+      allow update: if false;
+      allow delete: if isSignedIn() && isValidRoomCode(roomCode) && existing().creatorUid == request.auth.uid;
+    }
+
+    match /conversations/{conversationId} {
+      allow get, list: if isSignedIn() && request.auth.uid in resource.data.memberUids;
+
+      allow create: if isSignedIn() &&
+                       isValidId(conversationId) &&
+                       request.auth.uid in incoming().memberUids &&
+                       incoming().creatorUid == request.auth.uid &&
+                       incoming().keys().hasAll(['type', 'title', 'creatorUid', 'memberUids', 'memberNicknames', 'memberEmojis', 'memberColors', 'memberPublicKeys', 'wrappedRoomKeys', 'ephemeralTtlSeconds', 'lastMessagePreview', 'createdAt', 'updatedAt']) &&
+                       incoming().keys().hasOnly(['type', 'title', 'roomCode', 'creatorUid', 'memberUids', 'memberNicknames', 'memberEmojis', 'memberColors', 'memberBorders', 'memberPublicKeys', 'wrappedRoomKeys', 'ephemeralTtlSeconds', 'lastMessagePreview', 'createdAt', 'updatedAt']) &&
+                       isValidConversation(incoming());
+
+      allow update: if isSignedIn() &&
+                       isValidId(conversationId) &&
+                       isValidConversation(incoming()) &&
+                       incoming().type == existing().type &&
+                       incoming().creatorUid == existing().creatorUid &&
+                       incoming().createdAt == existing().createdAt &&
+                       (
+                         (request.auth.uid in existing().memberUids &&
+                          incoming().diff(existing()).affectedKeys().hasOnly(['memberUids', 'memberNicknames', 'memberEmojis', 'memberColors', 'memberBorders', 'memberPublicKeys', 'wrappedRoomKeys', 'ephemeralTtlSeconds', 'lastMessagePreview', 'updatedAt'])) ||
+                         (existing().type == 'GROUP_ROOM' &&
+                          request.auth.uid in incoming().memberUids &&
+                          incoming().memberUids.hasAll(existing().memberUids) &&
+                          incoming().diff(existing()).affectedKeys().hasOnly(['memberUids', 'memberNicknames', 'memberEmojis', 'memberColors', 'memberBorders', 'memberPublicKeys', 'updatedAt']))
+                       );
+
+      allow delete: if isSignedIn() && isValidId(conversationId) && existing().creatorUid == request.auth.uid;
+
+      match /messages/{messageId} {
+        allow get, list: if isSignedIn() && request.auth.uid in resource.data.memberUids;
+
+        allow create: if isSignedIn() &&
+                         isValidId(conversationId) &&
+                         isValidId(messageId) &&
+                         request.auth.uid in incoming().memberUids &&
+                         incoming().keys().hasAll(['memberUids', 'senderUid', 'senderName', 'senderAvatarColorIndex', 'type', 'ciphertextBase64', 'ivBase64', 'ttlSeconds', 'createdAt']) &&
+                         incoming().keys().hasOnly(['memberUids', 'senderUid', 'senderName', 'senderAvatarEmoji', 'senderAvatarColorIndex', 'senderBorderId', 'type', 'ciphertextBase64', 'ivBase64', 'mediaCiphertextBase64', 'mediaIvBase64', 'readByUids', 'ttlSeconds', 'createdAt']) &&
+                         isValidRelayMessage(incoming()) &&
+                         exists(/databases/$(database)/documents/conversations/$(conversationId)) &&
+                         request.auth.uid in get(/databases/$(database)/documents/conversations/$(conversationId)).data.memberUids;
+
+        allow update: if isSignedIn() &&
+                         isValidId(conversationId) &&
+                         isValidId(messageId) &&
+                         request.auth.uid in existing().memberUids &&
+                         incoming().diff(existing()).affectedKeys().hasOnly(['readByUids']) &&
+                         incoming().readByUids is list &&
+                         incoming().readByUids.size() <= 25 &&
+                         request.auth.uid in incoming().readByUids &&
+                         (!('readByUids' in existing()) || incoming().readByUids.hasAll(existing().readByUids));
+
+        allow delete: if isSignedIn() &&
+                         isValidId(conversationId) &&
+                         isValidId(messageId) &&
+                         request.auth.uid in resource.data.memberUids;
+      }
+    }
+  }
+}
